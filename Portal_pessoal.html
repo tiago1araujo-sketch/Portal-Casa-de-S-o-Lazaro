@@ -53,6 +53,27 @@
             box-shadow: 0 0 8px rgba(16, 185, 129, 0.6), inset 0 0 5px rgba(16, 185, 129, 0.3);
             text-shadow: 0 0 5px rgba(16, 185, 129, 0.5);
         }
+        .neon-badge-bright-yellow {
+            background-color: rgba(250, 204, 21, 0.16);
+            color: #fde047;
+            border: 1.5px solid #facc15;
+            box-shadow: 0 0 8px rgba(250, 204, 21, 0.65), inset 0 0 5px rgba(250, 204, 21, 0.3);
+            text-shadow: 0 0 5px rgba(250, 204, 21, 0.55);
+        }
+        .neon-badge-blue {
+            background-color: rgba(59, 130, 246, 0.16);
+            color: #93c5fd;
+            border: 1.5px solid #3b82f6;
+            box-shadow: 0 0 8px rgba(59, 130, 246, 0.65), inset 0 0 5px rgba(59, 130, 246, 0.3);
+            text-shadow: 0 0 5px rgba(59, 130, 246, 0.55);
+        }
+        .neon-badge-white {
+            background-color: rgba(255, 255, 255, 0.14);
+            color: #ffffff;
+            border: 1.5px solid #f8fafc;
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.65), inset 0 0 5px rgba(255, 255, 255, 0.25);
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.55);
+        }
         .btn-acao {
             background: none;
             border: none;
@@ -176,7 +197,55 @@
 
         /* Lista de aulas arrastável (SortableJS) */
         #gm-lista-aulas .sortable-ghost { opacity: 0.4; }
-    </style>
+        /* Tarot Clássico Oráculo — estilos isolados do portal */
+        #pause-tarot-root{--pause-tarot-ink:#291538;--pause-tarot-night:#160d29;--pause-tarot-violet:#5c3678;--pause-tarot-gold:#e8c879;--pause-tarot-cream:#fff7df;--pause-tarot-muted:#cfbdd8;font-family:Georgia,"Times New Roman",serif;color:var(--pause-tarot-cream);background:radial-gradient(circle at 50% 12%,#66447f 0,#29153e 42%,#120a20 100%);border:1px solid #e8c87980;border-radius:18px;overflow:hidden;box-shadow:0 16px 35px #0005}
+        html:not(.dark) #pause-tarot-root{--pause-tarot-ink:#34213d;--pause-tarot-night:#f8f0e5;--pause-tarot-violet:#734f8e;--pause-tarot-gold:#9b681f;--pause-tarot-cream:#34213d;--pause-tarot-muted:#694f77;background:radial-gradient(circle at 50% 12%,#f4e2bd 0,#dfc7e9 42%,#f8f0e5 100%)}
+        #pause-tarot-root *{box-sizing:border-box}#pause-tarot-root .pause-tarot-wrap{max-width:1040px;margin:auto;padding:36px 20px}#pause-tarot-root .pause-tarot-head{text-align:center}#pause-tarot-root .pause-tarot-kicker{text-transform:uppercase;letter-spacing:.2em;color:var(--pause-tarot-muted);font-size:.72rem}#pause-tarot-root .pause-tarot-title{font-size:clamp(2rem,6vw,3.7rem);margin:.12em 0;color:var(--pause-tarot-gold);text-shadow:0 2px 16px #0008}#pause-tarot-root .pause-tarot-intro{max-width:650px;margin:0 auto 1.2rem;line-height:1.55}#pause-tarot-root .pause-tarot-panel{background:#160d29d9;border:1px solid #e8c87977;border-radius:18px;box-shadow:0 12px 32px #0007;padding:clamp(16px,3vw,28px);margin:20px 0}html:not(.dark) #pause-tarot-root .pause-tarot-panel{background:#fffaf0dc;border-color:#9b681f88;box-shadow:0 10px 26px #6d4c7a30}#pause-tarot-root .pause-tarot-controls{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}#pause-tarot-root .pause-tarot-draw{font:700 1rem Georgia,serif;background:linear-gradient(135deg,#f2d889,#b87a37);border:0;border-radius:999px;padding:13px 24px;color:#28142b;cursor:pointer;box-shadow:0 4px 0 #77421c;transition:transform .2s}#pause-tarot-root .pause-tarot-draw:hover:not(:disabled){transform:translateY(-2px)}#pause-tarot-root .pause-tarot-draw:disabled{opacity:.55;cursor:not-allowed}#pause-tarot-root .pause-tarot-count{color:var(--pause-tarot-muted);font-size:.9rem}#pause-tarot-root .pause-tarot-study{display:flex;gap:7px;align-items:center;cursor:pointer;font-size:.92rem}#pause-tarot-root .pause-tarot-status{height:1.5em;text-align:center;margin:16px 0 6px;color:var(--pause-tarot-gold);font-style:italic}#pause-tarot-root .pause-tarot-table{height:270px;position:relative;overflow:hidden;border-radius:16px;background:radial-gradient(ellipse,#704570,#351c50 55%,#160c29);border:1px solid #dcb96455}html:not(.dark) #pause-tarot-root .pause-tarot-table{background:radial-gradient(ellipse,#e1b9d1,#bb95ce 55%,#76528c)}#pause-tarot-root .pause-tarot-table:after{content:'☾  ✦  ☽';position:absolute;top:43%;left:0;right:0;text-align:center;font-size:2rem;color:#f4d87966;letter-spacing:1.5rem;pointer-events:none}#pause-tarot-root .pause-tarot-shuffle,#pause-tarot-root .pause-tarot-revealed{width:100px;height:154px;border-radius:9px;position:absolute;left:calc(50% - 50px);top:48px;perspective:900px}#pause-tarot-root .pause-tarot-shuffle{z-index:var(--pause-tarot-layer);opacity:0;transform:translate(var(--pause-tarot-x),var(--pause-tarot-y)) rotate(var(--pause-tarot-r)) scale(.8);transition:transform 820ms cubic-bezier(.22,.8,.25,1),opacity 450ms ease}#pause-tarot-root .pause-tarot-shuffle.pause-tarot-concentrate{opacity:1;transform:translate(var(--pause-tarot-cx),var(--pause-tarot-cy)) rotate(var(--pause-tarot-cr)) scale(.96)}#pause-tarot-root .pause-tarot-shuffle.pause-tarot-spread{transform:translate(var(--pause-tarot-sx),var(--pause-tarot-sy)) rotate(var(--pause-tarot-sr)) scale(.84);transition-duration:1100ms}#pause-tarot-root .pause-tarot-shuffle.pause-tarot-converge{opacity:0;transform:translate(var(--pause-tarot-ex),var(--pause-tarot-ey)) rotate(var(--pause-tarot-er)) scale(.56);transition-duration:1250ms}#pause-tarot-root .pause-tarot-back{width:100%;height:100%;border:3px solid var(--pause-tarot-gold);border-radius:9px;background:repeating-radial-gradient(circle at center,#5e2d70 0 5px,#301940 6px 10px);display:grid;place-items:center;color:var(--pause-tarot-gold);font-size:2rem;box-shadow:0 8px 20px #0008}#pause-tarot-root .pause-tarot-back:before{content:'✦';border:1px solid var(--pause-tarot-gold);border-radius:50%;padding:13px}#pause-tarot-root .pause-tarot-revealed{display:none;z-index:30}#pause-tarot-root .pause-tarot-revealed.pause-tarot-show{display:block;animation:pause-tarot-reveal .8s ease both}@keyframes pause-tarot-reveal{from{transform:rotateY(90deg) scale(.6)}to{transform:rotateY(0) scale(1)}}#pause-tarot-root .pause-tarot-face{height:100%;border:3px solid var(--pause-tarot-gold);border-radius:9px;padding:7px;color:#24132f;background:linear-gradient(140deg,#fff9e7,#e7c96f);display:flex;flex-direction:column;text-align:center;justify-content:space-between;overflow:hidden}#pause-tarot-root .pause-tarot-face small{font-weight:bold}#pause-tarot-root .pause-tarot-art{font-size:4.2rem;line-height:1;filter:drop-shadow(1px 2px 0 #fff)}#pause-tarot-root .pause-tarot-result{display:none;text-align:center;margin-top:20px}#pause-tarot-root .pause-tarot-result.pause-tarot-show{display:block;animation:pause-tarot-rise .5s ease}@keyframes pause-tarot-rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}#pause-tarot-root .pause-tarot-result h3{color:var(--pause-tarot-gold);font-size:1.5rem;margin:.2em}#pause-tarot-root .pause-tarot-tags{color:var(--pause-tarot-gold);font-style:italic}#pause-tarot-root .pause-tarot-message{font-size:1.04rem;line-height:1.5;max-width:700px;margin:10px auto}#pause-tarot-root .pause-tarot-note{max-width:720px;margin:14px auto 0;padding:12px;border-radius:10px;background:#ffffff16;line-height:1.45}#pause-tarot-root summary{cursor:pointer;color:var(--pause-tarot-gold);font-size:1.15rem;font-weight:bold}#pause-tarot-root .pause-tarot-search{width:100%;padding:11px 13px;margin-top:15px;border-radius:8px;border:1px solid #c9a760;background:#fff9e9;color:#25142e;font:1rem Georgia,serif}#pause-tarot-root .pause-tarot-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:8px;margin:15px 0 0}#pause-tarot-root .pause-tarot-list li{padding:10px;border:1px solid #ffffff35;border-radius:8px;background:#ffffff10}#pause-tarot-root .pause-tarot-list strong{color:var(--pause-tarot-gold);display:block}#pause-tarot-root .pause-tarot-list span{font-size:.82rem;color:var(--pause-tarot-muted)}@media(max-width:500px){#pause-tarot-root .pause-tarot-table{height:235px}#pause-tarot-root .pause-tarot-shuffle,#pause-tarot-root .pause-tarot-revealed{top:35px}}
+        /* Reflexão — complemento isolado do portal */
+        #pause-tarot-modal{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(11,19,43,.86);backdrop-filter:blur(7px)}
+        #pause-tarot-modal[hidden]{display:none}#pause-tarot-root{width:min(960px,100%);max-height:92vh;overflow:auto}.pause-tarot-pause-close{position:absolute;right:15px;top:9px;border:0;background:transparent;color:var(--pause-tarot-cream);font-size:1.8rem;cursor:pointer}.pause-tarot-progress{height:6px;max-width:400px;margin:0 auto 10px;border-radius:9px;background:#ffffff24;overflow:hidden}.pause-tarot-progress i{display:block;width:0;height:100%;background:#e8c879;transition:width 4s linear}.pause-tarot-particle{position:absolute;z-index:2;color:#f4d879;animation:pause-tarot-spark 1.1s ease-in-out infinite alternate}@keyframes pause-tarot-spark{to{transform:translateY(-22px) rotate(180deg);opacity:.25}}#pause-tarot-root .pause-tarot-wrap{position:relative}@media(max-width:500px){#pause-tarot-root{max-height:95vh}}
+
+        /* Menu de Chakras & Ervas: número e título em colunas para evitar duplicidade e quebras confusas. */
+        #menu-curso.menu-chakras-ervas { gap: 0.35rem; }
+        #menu-curso.menu-chakras-ervas button {
+            display: grid;
+            grid-template-columns: 2.35rem minmax(0, 1fr);
+            align-items: start;
+            gap: 0.2rem;
+            min-height: 3.15rem;
+            margin: 0;
+            padding: 0.7rem 0.75rem;
+            text-align: left;
+            line-height: 1.42;
+            white-space: normal;
+            overflow-wrap: break-word;
+            border-left: 3px solid transparent;
+        }
+        #menu-curso.menu-chakras-ervas .chakra-nav-number { color: #b45309; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; line-height: 1.7; }
+        .dark #menu-curso.menu-chakras-ervas .chakra-nav-number { color: #F4A261; }
+        #menu-curso.menu-chakras-ervas .chakra-nav-title { min-width: 0; }
+        #menu-curso.menu-chakras-ervas button:hover { background: #f1f5f9; color: #92400e; }
+        .dark #menu-curso.menu-chakras-ervas button:hover { background: #263b5a; color: #F7D488; }
+        #menu-curso.menu-chakras-ervas button.menu-chakras-ervas-active { background: #fff7df; color: #92400e; font-weight: 600; border-left-color: #d97706; }
+        .dark #menu-curso.menu-chakras-ervas button.menu-chakras-ervas-active { background: #314967; color: #fff3c4; border-left-color: #F4A261; }
+        @media (max-width: 640px) {
+            #menu-curso.menu-chakras-ervas button { grid-template-columns: 2.05rem minmax(0, 1fr); padding: 0.65rem; }
+        }
+        .pause-tarot-ere-idle, .pause-tarot-ere-idle * { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath fill='%23fff7df' stroke='%23291538' stroke-width='1.5' d='M16 3c4 0 7 3 7 7v3c3 1 5 4 5 8v7H4v-7c0-4 2-7 5-8v-3c0-4 3-7 7-7z'/%3E%3Ccircle cx='13' cy='12' r='1.5' fill='%23291538'/%3E%3Ccircle cx='19' cy='12' r='1.5' fill='%23291538'/%3E%3Cpath d='M12 17q4 3 8 0M8 7l-4-3m20 3 4-3' fill='none' stroke='%23e8c879' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") 3 3, auto !important; }
+
+    
+/* Quiz dos 7 Chakras */
+#chakra-quiz-root .chakra-quiz-option { width:100%; text-align:left; padding:0.9rem 1rem; margin:0.55rem 0; border:1px solid #cbd5e1; border-radius:0.75rem; color:#334155; background:#fff; transition:all .16s ease; }
+#chakra-quiz-root .chakra-quiz-option:hover:not(:disabled) { border-color:#d97706; background:#fff7ed; }
+#chakra-quiz-root .chakra-quiz-option:disabled { cursor:default; }
+.dark #chakra-quiz-root .chakra-quiz-option { background:#1C2541; border-color:#3A506B; color:#e2e8f0; }
+.dark #chakra-quiz-root .chakra-quiz-option:hover:not(:disabled) { background:#263b5a; border-color:#F4A261; }
+#chakra-quiz-root .chakra-quiz-option.is-correct { background:#059669; border-color:#059669; color:#fff; }
+#chakra-quiz-root .chakra-quiz-option.is-wrong { background:#dc2626; border-color:#dc2626; color:#fff; }
+#chakra-quiz-root .chakra-certificate { border:3px solid #b7791f; outline:5px solid #fff3b0; outline-offset:-10px; background:#fffdf5; color:#18213A; padding:2rem; text-align:center; border-radius:0.75rem; }
+@media print { #portal-screen > header, #portal-screen > footer, #dashboard-content, #curso-content > button, #curso-content > .grid > div:first-child, #titulo-aula, #chakra-quiz-root .no-print { display:none !important; } #curso-content, #curso-content > .grid, #curso-content > .grid > div:last-child, #texto-aula, #chakra-quiz-root { display:block !important; border:0 !important; box-shadow:none !important; padding:0 !important; margin:0 !important; background:#fff !important; } #chakra-quiz-root .chakra-certificate { display:block !important; margin:0; min-height:170mm; } }
+
+</style>
 </head>
 <body class="bg-slate-100 dark:bg-darkBlue-900 font-sans text-slate-900 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-300">
 
@@ -286,8 +355,27 @@
                             class="w-full px-3 py-2 bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-700 rounded-lg text-slate-900 dark:text-white focus:ring-2 focus:ring-brandYellow focus:outline-none text-sm transition-colors"></textarea>
                         <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Texto curto que aparece no card do módulo, na tela inicial.</p>
                     </div>
+                    <div class="grid sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="gm-tag" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Etiqueta do card</label>
+                            <input type="text" id="gm-tag" maxlength="40" placeholder="Ex.: Curso avançado"
+                                class="w-full px-3 py-2 bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-700 rounded-lg text-slate-900 dark:text-white focus:ring-2 focus:ring-brandYellow focus:outline-none text-sm transition-colors">
+                            <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Texto exibido no selo acima do título.</p>
+                        </div>
+                        <div>
+                            <label for="gm-tag-neon" class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Cor da etiqueta</label>
+                            <select id="gm-tag-neon" class="w-full px-3 py-2 bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-700 rounded-lg text-slate-900 dark:text-white focus:ring-2 focus:ring-brandYellow focus:outline-none text-sm transition-colors">
+                                <option value="neon-badge-yellow">Laranja</option>
+                                <option value="neon-badge-bright-yellow">Amarelo</option>
+                                <option value="neon-badge-blue">Azul</option>
+                                <option value="neon-badge-white">Branco</option>
+                                <option value="neon-badge-purple">Roxo</option>
+                                <option value="neon-badge-emerald">Verde</option>
+                            </select>
+                        </div>
+                    </div>
                     <div class="flex flex-wrap items-center gap-3">
-                        <button type="submit" class="bg-brandYellow hover:bg-brandYellow-light text-darkBlue-900 px-4 py-2 rounded-lg text-sm font-bold transition">Salvar nome e descrição</button>
+                        <button type="submit" class="bg-brandYellow hover:bg-brandYellow-light text-darkBlue-900 px-4 py-2 rounded-lg text-sm font-bold transition">Salvar informações do card</button>
                         <span id="gm-status" class="text-xs"></span>
                     </div>
                 </form>
@@ -385,7 +473,7 @@
 
             <div class="flex justify-between items-center mb-4">
                 <p class="text-xs text-slate-500 dark:text-slate-400">Defina quais módulos cada aluno pode acessar marcando as caixas correspondentes:</p>
-                <button onclick="migrarDadosAntigos()" title="Cria no Firebase os usuários que ainda existem apenas no localStorage deste navegador" class="bg-slate-200 dark:bg-darkBlue-700 border border-slate-300 dark:border-darkBlue-600 text-slate-700 dark:text-slate-200 hover:bg-slate-300 dark:hover:bg-darkBlue-600 px-3 py-1.5 rounded-lg text-xs font-medium transition whitespace-nowrap ml-3">Migrar dados antigos</button>
+                <button onclick="migrarDadosAntigos()" title="Cria no Firebase os usuários que ainda existem apenas no localStorage deste navegador" class="hidden">Migração desativada</button>
             </div>
 
             <div class="overflow-x-auto flex-1 mb-4 border border-slate-200 dark:border-darkBlue-700 rounded-lg">
@@ -694,6 +782,14 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
         </footer>
     </div>
 
+    <!-- REFLEXÃO: acessível a todos os usuários logados, fora dos módulos -->
+    <button id="pause-tarot-button" type="button" onclick="abrirPauseTarot()" aria-haspopup="dialog" aria-controls="pause-tarot-modal" class="hidden fixed bottom-6 right-6 z-40 bg-violet-700 hover:bg-violet-600 text-white border border-amber-300/70 shadow-xl px-4 py-3 rounded-full text-sm font-bold transition flex items-center gap-2">
+        <span aria-hidden="true">✦</span> Reflexão
+    </button>
+    <div id="pause-tarot-modal" hidden role="dialog" aria-modal="true" aria-labelledby="pause-tarot-titulo">
+        <div id="pause-tarot-root" tabindex="-1"></div>
+    </div>
+
     <!-- ================= FIREBASE (Authentication + Firestore) ================= -->
     <script type="module">
         import { initializeApp, deleteApp } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-app.js";
@@ -736,23 +832,36 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
     </script>
 
     <script>
-        // usuariosPadrao agora só serve de fonte de dados para a migração das contas antigas do
-        // localStorage para o Firestore (botão "Migrar dados antigos" no modal Gerenciar Alunos).
-        const usuariosPadrao = [
-            { user: 'admin', email: 'admin@portal.com', senha: '001313', nome: 'Administrador', isAdmin: true, modulosPermitidos: ['espiritualidade', 'xamanismo', 'ervas', 'quiz_umbanda'] },
-            { user: 'bruno.tonicelli@hotmail.com', email: 'bruno.tonicelli@hotmail.com', senha: '123456', nome: 'Bruno Tonicelli', isAdmin: false, modulosPermitidos: ['espiritualidade'] },
-            { user: 'tiago.araujo@gmail.com', email: 'tiago.araujo@gmail.com', senha: '123456', nome: 'Tiago Araújo', isAdmin: false, modulosPermitidos: ['espiritualidade', 'quiz_umbanda'] }
-        ];
+        // As contas e as senhas não são distribuídas no navegador.
+        // Crie usuários pelo painel administrativo com senhas individuais.
 
-        const avisosPadrao = [
-            { id: 1, texto: 'Bem-vindos ao novo Portal de Estudos! Verifiquem seus módulos liberados.', imagem: '' }
-        ];
+        // Avisos são compartilhados pelo Firestore. O navegador mantém apenas a marcação de leitura.
+        let avisosGlobais = [];
 
-        function salvarAvisos() {
-            localStorage.setItem('portal_avisos_dados', JSON.stringify(avisosGlobais));
+        function normalizarUrlImagemAviso(valor) {
+            if (!valor) return '';
+            try {
+                const url = new URL(valor);
+                return url.protocol === 'https:' ? url.href : '';
+            } catch (err) {
+                return '';
+            }
         }
 
-        let avisosGlobais = JSON.parse(localStorage.getItem('portal_avisos_dados')) || avisosPadrao;
+        async function carregarAvisos() {
+            try {
+                const consulta = window.fb.query(window.fb.collection(db, 'avisos'), window.fb.orderBy('criadoEm', 'asc'));
+                const snap = await window.fb.getDocs(consulta);
+                avisosGlobais = snap.docs.map(docSnap => {
+                    const dado = docSnap.data();
+                    return { id: docSnap.id, texto: String(dado.texto || ''), imagem: normalizarUrlImagemAviso(dado.imagem) };
+                });
+            } catch (err) {
+                console.error('Erro ao carregar avisos:', err);
+                avisosGlobais = [];
+            }
+            return avisosGlobais;
+        }
 
         let historicoQuizzes = JSON.parse(localStorage.getItem('portal_historico_quizzes')) || [];
 
@@ -808,7 +917,7 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
                 return;
             }
             usuarioAtual = perfil;
-            carregarPortal(perfil);
+            await carregarPortal(perfil);
         }
 
         // Tela do quiz: continua no código; no banco de dados fica só o card do módulo.
@@ -1621,15 +1730,6 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
                     '1. Conceitos Fundamentais': `<h2 class="text-xl font-bold text-emerald-600 dark:text-emerald-400 mb-2">Conceitos Fundamentais do Xamanismo</h2><p class="mb-3">O xamanismo não é uma religião centralizada...</p>`
                 }
             },
-            ervas: {
-                titulo: 'Ervas e Folhas para Cuidados',
-                descricao: 'Os banhos de ervas são práticas ancestrais para limpeza e renovação energética.',
-                tag: 'Novo Módulo',
-                tagNeon: 'neon-badge-purple',
-                aulas: {
-                    '1 - Introdução aos Banhos': `<p class="mb-4">Os banhos de ervas são práticas ancestrais para limpeza e renovação energética.</p>`
-                }
-            },
             quiz_umbanda: {
                 titulo: 'Questões sobre Espiritualidade',
                 descricao: 'Teste seus conhecimentos sobre a história, fundamentos e práticas espirituais.',
@@ -1644,7 +1744,7 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
         // ================= MÓDULOS E AULAS (Firestore) =================
         const CHAVE_CURSOS_ANTIGA = 'portal_cursos_dados';
         const CLASSES_CAIXA_DESTAQUE = 'caixa-destaque bg-slate-50 dark:bg-darkBlue-900/50 border border-slate-200 dark:border-darkBlue-700 p-4 rounded-xl';
-        const ETIQUETAS_NEON = ['neon-badge-yellow', 'neon-badge-purple', 'neon-badge-emerald'];
+        const ETIQUETAS_NEON = ['neon-badge-yellow', 'neon-badge-bright-yellow', 'neon-badge-blue', 'neon-badge-white', 'neon-badge-purple', 'neon-badge-emerald'];
 
         let modulos = [];          // cards dos módulos (coleção "cursos"), já em ordem
         let aulasPorModulo = {};   // cursoId -> aulas já carregadas, em ordem
@@ -1777,13 +1877,15 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
             }
         }
 
-        function carregarPortal(usuario) {
+        async function carregarPortal(usuario) {
             document.getElementById('login-screen').classList.add('hidden');
             document.getElementById('portal-screen').classList.remove('hidden');
             document.getElementById('dashboard-content').classList.remove('hidden');
             document.getElementById('curso-content').classList.add('hidden');
             document.getElementById('user-display-name').textContent = `Olá, ${usuario.nome}`;
+            document.getElementById('pause-tarot-button').classList.remove('hidden');
 
+            await carregarAvisos();
             renderizarAvisos();
             exibirModulos(usuario);
             verificarExibicaoAvisoFluante(usuario);
@@ -1824,28 +1926,48 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
             tbody.innerHTML = html;
         }
 
+        function criarImagemAviso(url, classes) {
+            const segura = normalizarUrlImagemAviso(url);
+            if (!segura) return null;
+            const imagem = document.createElement('img');
+            imagem.src = segura;
+            imagem.alt = 'Imagem do aviso';
+            imagem.className = classes;
+            imagem.loading = 'lazy';
+            return imagem;
+        }
+
         function verificarExibicaoAvisoFluante(usuario) {
-            if (!avisosGlobais || avisosGlobais.length === 0) return;
+            if (!avisosGlobais.length) return;
             const ultimoAviso = avisosGlobais[avisosGlobais.length - 1];
-            const chaveLocalStorage = `aviso_visto_${usuario.email}_${ultimoAviso.id}`;
-            const jaVisto = localStorage.getItem(chaveLocalStorage);
+            const chaveLocalStorage = `aviso_visto_${usuario.uid}_${ultimoAviso.id}`;
+            if (localStorage.getItem(chaveLocalStorage)) return;
 
-            if (!jaVisto) {
-                let conteudoHtml = `<p class="flex items-start gap-2"><i class="fas fa-info-circle text-amber-500 mt-0.5"></i> <span>${ultimoAviso.texto}</span></p>`;
-                if (ultimoAviso.imagem) {
-                    conteudoHtml += `<div class="mt-3 rounded-lg overflow-hidden border border-slate-200 dark:border-darkBlue-700"><img src="${ultimoAviso.imagem}" alt="Imagem do aviso" class="w-full h-auto object-cover max-h-64"></div>`;
-                }
-
-                document.getElementById('texto-aviso-fluante').innerHTML = conteudoHtml;
-                const modal = document.getElementById('modal-aviso-fluante');
-                const conteudo = document.getElementById('modal-aviso-conteudo');
-                modal.classList.remove('hidden');
-                setTimeout(() => {
-                    conteudo.classList.remove('scale-95', 'opacity-0');
-                    conteudo.classList.add('scale-100', 'opacity-100');
-                }, 10);
-                localStorage.setItem(chaveLocalStorage, 'true');
+            const destino = document.getElementById('texto-aviso-fluante');
+            destino.replaceChildren();
+            const linha = document.createElement('p');
+            linha.className = 'flex items-start gap-2';
+            const icone = document.createElement('i');
+            icone.className = 'fas fa-info-circle text-amber-500 mt-0.5';
+            const texto = document.createElement('span');
+            texto.textContent = ultimoAviso.texto;
+            linha.append(icone, texto);
+            destino.appendChild(linha);
+            const imagem = criarImagemAviso(ultimoAviso.imagem, 'w-full h-auto object-cover max-h-64');
+            if (imagem) {
+                const caixa = document.createElement('div');
+                caixa.className = 'mt-3 rounded-lg overflow-hidden border border-slate-200 dark:border-darkBlue-700';
+                caixa.appendChild(imagem);
+                destino.appendChild(caixa);
             }
+            const modal = document.getElementById('modal-aviso-fluante');
+            const conteudo = document.getElementById('modal-aviso-conteudo');
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                conteudo.classList.remove('scale-95', 'opacity-0');
+                conteudo.classList.add('scale-100', 'opacity-100');
+            }, 10);
+            localStorage.setItem(chaveLocalStorage, 'true');
         }
 
         function fecharAvisoFluante() {
@@ -1857,68 +1979,52 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
         }
 
         function fecharAvisoFluantePorFora(event) {
-            if (event.target.id === 'modal-aviso-fluante') {
-                fecharAvisoFluante();
-            }
+            if (event.target.id === 'modal-aviso-fluante') fecharAvisoFluante();
         }
 
         function renderizarAvisos() {
             const container = document.getElementById('mural-avisos-container');
-            if (!avisosGlobais || avisosGlobais.length === 0) {
-                container.innerHTML = '';
-                return;
-            }
-
-            let html = `
-                <div class="bg-white dark:bg-darkBlue-800 border border-amber-500/30 dark:border-brandYellow/30 rounded-2xl p-6 shadow-xl relative overflow-hidden transition-colors duration-300">
-                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brandYellow to-amber-500"></div>
-                    <div class="flex items-center space-x-3 mb-5">
-                        <div class="w-10 h-10 rounded-xl bg-amber-100 dark:bg-brandYellow/10 border border-amber-300 dark:border-brandYellow/50 flex items-center justify-center text-amber-600 dark:text-brandYellow shadow-sm">
-                            <i class="fas fa-bullhorn text-lg"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-bold text-slate-900 dark:text-white tracking-wide">Mural de Avisos da Casa</h3>
-                            <p class="text-xs text-slate-500 dark:text-slate-400">Fique por dentro das últimas novidades e comunicados</p>
-                        </div>
-                    </div>
-                    <div class="space-y-4">
-            `;
-
-            avisosGlobais.forEach((aviso, idx) => {
-                let imagemHtml = '';
-                if (aviso.imagem) {
-                    imagemHtml = `
-                        <div class="mt-3 rounded-xl overflow-hidden border border-slate-200 dark:border-darkBlue-700 max-w-md">
-                            <img src="${aviso.imagem}" alt="Imagem do aviso" class="w-full h-auto object-cover max-h-72">
-                        </div>
-                    `;
+            container.replaceChildren();
+            if (!avisosGlobais.length) return;
+            const painel = document.createElement('div');
+            painel.className = 'bg-white dark:bg-darkBlue-800 border border-amber-500/30 dark:border-brandYellow/30 rounded-2xl p-6 shadow-xl relative overflow-hidden transition-colors duration-300';
+            const faixa = document.createElement('div');
+            faixa.className = 'absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brandYellow to-amber-500';
+            const titulo = document.createElement('h3');
+            titulo.className = 'text-lg font-bold text-slate-900 dark:text-white tracking-wide mb-5';
+            titulo.textContent = 'Mural de Avisos da Casa';
+            const lista = document.createElement('div');
+            lista.className = 'space-y-4';
+            avisosGlobais.forEach((aviso, indice) => {
+                const item = document.createElement('div');
+                item.className = 'flex items-start space-x-3 p-4 rounded-xl bg-slate-50 dark:bg-darkBlue-900/80 border border-slate-200/80 dark:border-darkBlue-700/80';
+                const numero = document.createElement('span');
+                numero.className = 'flex-shrink-0 w-6 h-6 rounded-full bg-amber-500/10 dark:bg-brandYellow/10 text-amber-600 dark:text-brandYellow font-bold text-xs flex items-center justify-center mt-0.5';
+                numero.textContent = String(indice + 1);
+                const conteudo = document.createElement('div');
+                conteudo.className = 'flex-1';
+                const texto = document.createElement('p');
+                texto.className = 'text-sm text-slate-700 dark:text-slate-200 leading-relaxed';
+                texto.textContent = aviso.texto;
+                conteudo.appendChild(texto);
+                const imagem = criarImagemAviso(aviso.imagem, 'w-full h-auto object-cover max-h-72');
+                if (imagem) {
+                    const caixa = document.createElement('div');
+                    caixa.className = 'mt-3 rounded-xl overflow-hidden border border-slate-200 dark:border-darkBlue-700 max-w-md';
+                    caixa.appendChild(imagem);
+                    conteudo.appendChild(caixa);
                 }
-
-                html += `
-                    <div class="flex items-start space-x-3 p-4 rounded-xl bg-slate-50 dark:bg-darkBlue-900/80 border border-slate-200/80 dark:border-darkBlue-700/80 transition hover:border-amber-400/50">
-                        <span class="flex-shrink-0 w-6 h-6 rounded-full bg-amber-500/10 dark:bg-brandYellow/10 text-amber-600 dark:text-brandYellow font-bold text-xs flex items-center justify-center mt-0.5">
-                            ${idx + 1}
-                        </span>
-                        <div class="flex-1">
-                            <p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                                ${aviso.texto}
-                            </p>
-                            ${imagemHtml}
-                        </div>
-                    </div>
-                `;
+                item.append(numero, conteudo);
+                lista.appendChild(item);
             });
-
-            html += `
-                    </div>
-                </div>
-            `;
-            container.innerHTML = html;
+            painel.append(faixa, titulo, lista);
+            container.appendChild(painel);
         }
 
         function mensagemGradeModulos(texto) {
             return `<div class="md:col-span-3 bg-white dark:bg-darkBlue-800 border border-slate-200 dark:border-darkBlue-700 rounded-xl p-6 text-center text-sm text-slate-500 dark:text-slate-400">${texto}</div>`;
         }
+
 
         async function exibirModulos(usuario) {
             const container = document.getElementById('grades-cursos-container');
@@ -1955,6 +2061,8 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
                 const chave = modulo.id;
                 const moduloLiberado = usuario.isAdmin || (usuario.modulosPermitidos || []).includes(chave);
                 const etiqueta = ETIQUETAS_NEON.includes(modulo.tagNeon) ? modulo.tagNeon : 'neon-badge-yellow';
+                const tituloModulo = modulo.titulo;
+                const descricaoModulo = modulo.descricao;
                 const cardDiv = document.createElement('div');
                 cardDiv.className = 'bg-white dark:bg-darkBlue-800 border border-slate-200 dark:border-darkBlue-700 rounded-xl p-6 shadow-md flex flex-col justify-between transition-colors duration-300 hover:border-brandYellow/50';
                 if (!moduloLiberado) cardDiv.classList.add('module-locked');
@@ -1978,8 +2086,8 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
                         <div class="flex justify-between items-start mb-3">
                             <span class="text-xs font-semibold px-2.5 py-1 rounded-full ${etiqueta}">${escaparHtml(modulo.tag || 'Módulo')}</span>
                         </div>
-                        <h4 class="text-lg font-bold text-slate-900 dark:text-white mb-2">${escaparHtml(modulo.titulo)}</h4>
-                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-4 card-description">${escaparHtml(modulo.descricao)}</p>
+                        <h4 class="text-lg font-bold text-slate-900 dark:text-white mb-2">${escaparHtml(tituloModulo)}</h4>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mb-4 card-description">${escaparHtml(descricaoModulo)}</p>
                     </div>
                     <div>
                         ${acaoModulo}
@@ -2005,8 +2113,9 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
 
         function marcarAulaAtiva(botaoAtivo) {
             const classesAtivo = ['bg-amber-100', 'dark:bg-darkBlue-700', 'text-amber-700', 'dark:text-brandYellow', 'font-bold'];
-            document.querySelectorAll('#menu-curso button').forEach(b => b.classList.remove(...classesAtivo));
+            document.querySelectorAll('#menu-curso button').forEach(b => b.classList.remove(...classesAtivo, 'menu-chakras-ervas-active'));
             botaoAtivo.classList.add(...classesAtivo);
+            if (botaoAtivo.closest('#menu-curso.menu-chakras-ervas')) botaoAtivo.classList.add('menu-chakras-ervas-active');
         }
 
         function encerraAbaRecolhivel(no) {
@@ -2056,6 +2165,8 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
             const tituloAula = document.getElementById('titulo-aula');
             const textoAula = document.getElementById('texto-aula');
             menuUl.innerHTML = '';
+            const ehModuloChakras = /chakr/i.test(`${chave} ${modulo.titulo || ''}`);
+            menuUl.classList.toggle('menu-chakras-ervas', ehModuloChakras);
 
             if (modulo.tipo === 'quiz') {
                 adicionarItemMenuAula(menuUl, '1 - Quiz Interativo', botao => {
@@ -2087,10 +2198,23 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
                 return;
             }
 
+            const aulasDoModulo = aulas;
+
             let primeiraAula = null;
-            aulas.forEach((aula, indice) => {
-                const tituloNumerado = `${indice + 1} - ${aula.titulo}`;
-                const botao = adicionarItemMenuAula(menuUl, tituloNumerado, b => {
+            const rotulosNavegacaoChakras = [
+                'Introdução aos Chakras',
+                '🔴 Chakra Básico (Muladhara / Raiz)',
+                '🟠 Chakra Sacro ou Umbilical',
+                '🟡 Chakra do Plexo Solar (Manipura)',
+                '🟢 Chakra Cardíaco (Anahata)',
+                '🔵 Chakra Laríngeo (Vishuddha)',
+                '🔵 Chakra Frontal ou Terceiro Olho (Ajna)',
+                '⚪ Chakra Coronário (Sahasrara)'
+            ];
+            aulasDoModulo.forEach((aula, indice) => {
+                const tituloNumerado = ehModuloChakras ? aula.titulo : `${indice + 1} - ${aula.titulo}`;
+                const rotuloMenu = ehModuloChakras && indice < 8 ? rotulosNavegacaoChakras[indice] : tituloNumerado;
+                const botao = adicionarItemMenuAula(menuUl, rotuloMenu, b => {
                     marcarAulaAtiva(b);
                     tituloAula.textContent = tituloNumerado;
                     textoAula.innerHTML = aula.conteudo
@@ -2098,8 +2222,24 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
                         : '<p class="text-slate-500 dark:text-slate-400">Esta aula ainda não tem conteúdo.</p>';
                     montarAbasRecolhiveis(textoAula);
                 });
+                if (ehModuloChakras && indice < 8) {
+                    const numero = document.createElement('span');
+                    numero.className = 'chakra-nav-number';
+                    numero.textContent = String(indice + 1).padStart(2, '0');
+                    const titulo = document.createElement('span');
+                    titulo.className = 'chakra-nav-title';
+                    titulo.textContent = rotuloMenu;
+                    botao.replaceChildren(numero, titulo);
+                }
                 if (indice === 0) primeiraAula = botao;
             });
+            // Exibe o quiz somente em módulos cujo título ou ID contenha Chakra/Chakras.
+            if (ehModuloChakras) {
+                adicionarItemMenuAula(menuUl, 'Quiz dos 7 Chakras', botao => {
+                    marcarAulaAtiva(botao);
+                    abrirQuizChakras();
+                });
+            }
             primeiraAula.click();
         }
 
@@ -2344,6 +2484,8 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
             moduloEmGestao = cursoId;
             document.getElementById('gm-titulo').value = modulo.titulo || '';
             document.getElementById('gm-descricao').value = modulo.descricao || '';
+            document.getElementById('gm-tag').value = modulo.tag || 'Módulo';
+            document.getElementById('gm-tag-neon').value = ETIQUETAS_NEON.includes(modulo.tagNeon) ? modulo.tagNeon : 'neon-badge-yellow';
             document.getElementById('gm-status').textContent = '';
             const ehQuiz = modulo.tipo === 'quiz';
             document.getElementById('gm-aviso-quiz').classList.toggle('hidden', !ehQuiz);
@@ -2378,16 +2520,21 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
             if (!modulo) return;
             const titulo = document.getElementById('gm-titulo').value.trim();
             const descricao = document.getElementById('gm-descricao').value.trim();
+            const tag = document.getElementById('gm-tag').value.trim() || 'Módulo';
+            const tagNeonSelecionada = document.getElementById('gm-tag-neon').value;
+            const tagNeon = ETIQUETAS_NEON.includes(tagNeonSelecionada) ? tagNeonSelecionada : 'neon-badge-yellow';
             if (!titulo) return;
             const status = document.getElementById('gm-status');
             status.className = 'text-xs text-slate-500 dark:text-slate-400';
             status.textContent = 'Salvando...';
             try {
                 await window.fb.updateDoc(window.fb.doc(db, 'cursos', modulo.id), {
-                    titulo, descricao, atualizadoEm: window.fb.serverTimestamp()
+                    titulo, descricao, tag, tagNeon, atualizadoEm: window.fb.serverTimestamp()
                 });
                 modulo.titulo = titulo;
                 modulo.descricao = descricao;
+                modulo.tag = tag;
+                modulo.tagNeon = tagNeon;
                 renderizarGradesCursos(usuarioAtual);
                 status.className = 'text-xs font-medium text-emerald-600 dark:text-emerald-400';
                 status.textContent = 'Alterações salvas.';
@@ -3179,49 +3326,7 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
         }
 
         async function migrarDadosAntigos() {
-            if (!usuarioAtual || !usuarioAtual.isAdmin) {
-                alert('Você precisa estar logado como administrador para migrar dados.');
-                return;
-            }
-            if (!confirm('Isso vai criar no Firebase todos os usuários salvos localmente neste navegador que ainda não existam lá (comparando por e-mail). Deseja continuar?')) return;
-
-            const usuariosAntigos = JSON.parse(localStorage.getItem('portal_usuarios_dados')) || usuariosPadrao;
-            const snapAtual = await window.fb.getDocs(window.fb.collection(db, 'usuarios'));
-            const emailsExistentes = new Set();
-            snapAtual.forEach(d => emailsExistentes.add((d.data().email || '').toLowerCase()));
-
-            let migrados = 0, ignorados = 0, erros = 0;
-
-            for (const u of usuariosAntigos) {
-                if (emailsExistentes.has((u.email || '').toLowerCase())) { ignorados++; continue; }
-
-                let secondaryApp;
-                try {
-                    secondaryApp = window.fb.initializeApp(window.fb.firebaseConfig, 'migracao-' + Date.now() + '-' + migrados);
-                    const secondaryAuth = window.fb.getAuth(secondaryApp);
-                    const cred = await window.fb.createUserWithEmailAndPassword(secondaryAuth, u.email, u.senha || '123456');
-
-                    await window.fb.setDoc(window.fb.doc(db, 'usuarios', cred.user.uid), {
-                        nome: u.nome,
-                        email: u.email,
-                        role: u.isAdmin ? 'admin' : 'aluno',
-                        modulosPermitidos: u.modulosPermitidos || ['espiritualidade'],
-                        ativo: true,
-                        criadoEm: window.fb.serverTimestamp()
-                    });
-
-                    await window.fb.signOut(secondaryAuth);
-                    migrados++;
-                } catch (err) {
-                    console.error('Erro ao migrar', u.email, err);
-                    erros++;
-                } finally {
-                    if (secondaryApp) { await window.fb.deleteApp(secondaryApp); }
-                }
-            }
-
-            alert(`Migração concluída. Criados: ${migrados}. Já existiam: ${ignorados}. Erros: ${erros}.`);
-            atualizarTabelaAlunos();
+            alert('A migração pelo navegador foi desativada por segurança. Crie ou migre contas por uma ferramenta administrativa protegida.');
         }
 
         function abrirModalAvisos() {
@@ -3232,38 +3337,60 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
 
         function atualizarListaAvisosAdmin() {
             const container = document.getElementById('lista-avisos-admin');
-            container.innerHTML = '';
-            avisosGlobais.forEach((aviso, index) => {
+            container.replaceChildren();
+            avisosGlobais.forEach(aviso => {
                 const div = document.createElement('div');
-                div.className = 'flex justify-between items-center p-2.5 bg-slate-50 dark:bg-darkBlue-900 border border-slate-200 dark:border-darkBlue-700 rounded-lg text-xs';
-                div.innerHTML = `
-                    <div class="flex-1 mr-2">
-                        <span class="text-slate-700 dark:text-slate-300 font-medium">${aviso.texto}</span>
-                        ${aviso.imagem ? '<span class="block text-[10px] text-amber-500 mt-0.5"><i class="fas fa-image"></i> Com imagem anexada</span>' : ''}
-                    </div>
-                    <button onclick="removerAviso(${index})" class="text-red-500 hover:text-red-700 font-bold px-2">Remover</button>
-                `;
+                div.className = 'flex justify-between items-center gap-3 p-2.5 bg-slate-50 dark:bg-darkBlue-900 border border-slate-200 dark:border-darkBlue-700 rounded-lg text-xs';
+                const texto = document.createElement('span');
+                texto.className = 'flex-1 text-slate-700 dark:text-slate-300 font-medium';
+                texto.textContent = aviso.texto;
+                const botao = document.createElement('button');
+                botao.type = 'button';
+                botao.className = 'text-red-500 hover:text-red-700 font-bold px-2';
+                botao.textContent = 'Remover';
+                botao.addEventListener('click', () => removerAviso(aviso.id));
+                div.append(texto, botao);
                 container.appendChild(div);
             });
         }
 
-        function salvarNovoAviso(event) {
+        async function salvarNovoAviso(event) {
             event.preventDefault();
+            if (!usuarioAtual?.isAdmin) return;
             const texto = document.getElementById('novo-aviso-texto').value.trim();
-            const imagem = document.getElementById('novo-aviso-imagem').value.trim();
+            const imagemInformada = document.getElementById('novo-aviso-imagem').value.trim();
+            const imagem = normalizarUrlImagemAviso(imagemInformada);
             if (!texto) return;
-            avisosGlobais.push({ id: Date.now(), texto, imagem });
-            salvarAvisos();
-            atualizarListaAvisosAdmin();
-            renderizarAvisos();
-            event.target.reset();
+            if (imagemInformada && !imagem) {
+                alert('Informe uma URL de imagem HTTPS válida.');
+                return;
+            }
+            try {
+                await window.fb.addDoc(window.fb.collection(db, 'avisos'), {
+                    texto, imagem, criadoEm: window.fb.serverTimestamp(), criadoPor: usuarioAtual.uid
+                });
+                await carregarAvisos();
+                atualizarListaAvisosAdmin();
+                renderizarAvisos();
+                event.target.reset();
+            } catch (err) {
+                console.error('Erro ao publicar aviso:', err);
+                alert('Não foi possível publicar o aviso. Verifique suas permissões e tente novamente.');
+            }
         }
 
-        function removerAviso(index) {
-            avisosGlobais.splice(index, 1);
-            salvarAvisos();
-            atualizarListaAvisosAdmin();
-            renderizarAvisos();
+        async function removerAviso(id) {
+            if (!usuarioAtual?.isAdmin || !id) return;
+            if (!confirm('Remover este aviso?')) return;
+            try {
+                await window.fb.deleteDoc(window.fb.doc(db, 'avisos', id));
+                await carregarAvisos();
+                atualizarListaAvisosAdmin();
+                renderizarAvisos();
+            } catch (err) {
+                console.error('Erro ao remover aviso:', err);
+                alert('Não foi possível remover o aviso.');
+            }
         }
 
         let resultadosQuizCache = [];
@@ -3683,8 +3810,268 @@ Glorioso São Jorge, em nome de Deus, estenda-me o seu escudo e as suas poderosa
                 });
             }
         }
+        let focoAntesPausaTarot = null;
+        // ---------- Mensagem do dia ----------
+        function abrirPauseTarot() {
+            focoAntesPausaTarot = document.activeElement;
+            const modal = document.getElementById('pause-tarot-modal');
+            modal.hidden = false;
+            iniciarMensagemDoDia();
+            setTimeout(() => modal.querySelector('.pause-message-close')?.focus(), 0);
+        }
+
+        function fecharPauseTarot() {
+            document.getElementById('pause-tarot-modal').hidden = true;
+            if (focoAntesPausaTarot && typeof focoAntesPausaTarot.focus === 'function') focoAntesPausaTarot.focus();
+        }
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && !document.getElementById('pause-tarot-modal').hidden) fecharPauseTarot();
+        });
+
+        function iniciarMensagemDoDia() {
+            const root = document.getElementById('pause-tarot-root');
+            if (!root) return;
+
+            const mensagens = [
+                { tema: 'Caridade', texto: 'Que a caridade seja hoje a sua linguagem mais clara: um gesto fraterno, uma escuta paciente e um coração disponível podem iluminar muitos caminhos.' },
+                { tema: 'Fé e serenidade', texto: 'Confie no amparo de Deus. Mesmo nos dias difíceis, a fé serena ajuda a reconhecer a presença da luz em cada novo passo.' },
+                { tema: 'Caminho de Umbanda', texto: 'Na força da Umbanda, lembre-se: o bem praticado com humildade fortalece a caminhada e transforma o ambiente ao redor.' },
+                { tema: 'Reforma íntima', texto: 'A evolução espiritual se constrói nas escolhas pequenas: vigiar os pensamentos, cultivar a paciência e agir com amor.' },
+                { tema: 'Esperança', texto: 'Nenhuma noite é definitiva. A esperança renovada e a confiança no bem abrem espaço para um novo amanhecer.' },
+                { tema: 'Gratidão', texto: 'Agradeça pelas oportunidades de aprender, servir e recomeçar. A gratidão torna o coração mais atento às bênçãos do caminho.' },
+                { tema: 'Fraternidade', texto: 'Somos todos aprendizes. Ofereça respeito, acolhimento e compreensão; a fraternidade é uma forma concreta de oração.' },
+                { tema: 'Luz interior', texto: 'Reserve alguns instantes para silenciar. Na calma, a consciência encontra força para escolher a paz, a verdade e a luz.' },
+                { tema: 'Perdão', texto: 'Perdoar não apaga a experiência, mas liberta o coração para seguir com mais leveza e confiança na renovação.' },
+                { tema: 'Serviço', texto: 'Servir sem esperar recompensa é semear luz. Toda ajuda sincera, por menor que pareça, encontra eco no bem maior.' },
+                { tema: 'Paciência', texto: 'Cada espírito possui seu próprio tempo de aprendizado. Tenha paciência consigo e com o próximo, mantendo firmeza no bem.' },
+                { tema: 'Proteção e equilíbrio', texto: 'Que sua mente permaneça vigilante, seu coração em prece e suas atitudes alinhadas com a paz que deseja espalhar.' }
+            ];
+            const hoje = () => {
+                const data = new Date();
+                return `${data.getFullYear()}-${String(data.getMonth() + 1).padStart(2, '0')}-${String(data.getDate()).padStart(2, '0')}`;
+            };
+            const identificadorAluno = usuarioAtual?.uid || 'visitante';
+            const chave = `mensagem-do-dia-${identificadorAluno}`;
+            let registro = {};
+            try { registro = JSON.parse(localStorage.getItem(chave) || '{}'); } catch (err) { registro = {}; }
+            const jaRecebeu = registro.data === hoje() && Number.isInteger(registro.indice) && mensagens[registro.indice];
+            const indice = jaRecebeu ? registro.indice : Math.floor(Math.random() * mensagens.length);
+            const mensagem = mensagens[indice];
+
+            root.innerHTML = `
+                <div class="pause-tarot-wrap">
+                    <button class="pause-tarot-pause-close pause-message-close" type="button" aria-label="Fechar mensagem do dia">×</button>
+                    <header class="pause-tarot-head">
+                        <p class="pause-tarot-kicker">reflexão diária</p>
+                        <h2 id="pause-tarot-titulo" class="pause-tarot-title">Mensagem do Dia</h2>
+                        <p class="pause-tarot-intro">Uma pausa de luz, fé e inspiração para acompanhar sua jornada de estudos.</p>
+                    </header>
+                    <section class="pause-tarot-panel text-center">
+                        <div class="text-4xl mb-4" aria-hidden="true">✦</div>
+                        <p class="pause-tarot-tags pause-message-theme"></p>
+                        <p class="pause-tarot-message pause-message-text text-lg"></p>
+                        <p class="pause-tarot-note mt-6 pause-message-status" aria-live="polite"></p>
+                        <button class="pause-tarot-back-study pause-message-close-button" type="button">Fechar e voltar aos estudos</button>
+                    </section>
+                </div>`;
+
+            root.querySelector('.pause-message-theme').textContent = mensagem.tema;
+            root.querySelector('.pause-message-text').textContent = mensagem.texto;
+            root.querySelector('.pause-message-status').textContent = jaRecebeu
+                ? 'Esta é a sua mensagem de hoje. Uma nova mensagem estará disponível amanhã.'
+                : 'Esta é a sua mensagem de hoje. Guarde esta reflexão com carinho; uma nova mensagem estará disponível amanhã.';
+
+            if (!jaRecebeu) {
+                try { localStorage.setItem(chave, JSON.stringify({ data: hoje(), indice })); } catch (err) { console.warn('Não foi possível registrar a mensagem diária.', err); }
+            }
+            root.querySelector('.pause-message-close').addEventListener('click', fecharPauseTarot);
+            root.querySelector('.pause-message-close-button').addEventListener('click', fecharPauseTarot);
+        }
+
+
+        // Cursor de Erê: entra apenas após três minutos sem interação e nunca durante digitação.
+        (function iniciarCursorErePorInatividade() {
+            const classe = 'pause-tarot-ere-idle';
+            let temporizador;
+            const focoEditavel = () => { const el = document.activeElement; return !!el && (el.matches('input, textarea, select') || el.isContentEditable); };
+            const remover = () => document.documentElement.classList.remove(classe);
+            const agendar = () => { clearTimeout(temporizador); remover(); temporizador = setTimeout(() => { if (!focoEditavel()) document.documentElement.classList.add(classe); }, 180000); };
+            ['mousemove','mousedown','click','touchstart','keydown','scroll','input','focusin'].forEach(evento => document.addEventListener(evento, agendar, { passive: evento !== 'keydown' }));
+            agendar();
+        })();
+    
+        // ---------- Quiz dos 7 Chakras ----------
+        const PERGUNTAS_QUIZ_CHAKRAS = [{"id":1,"text":"Qual é o significado original da palavra sânscrita \"Chakra\"?","options":["Raiz ou fundação","Roda ou disco em movimento","Ponte de luz","Flor de lótus aberta"],"answer":"B"},{"id":2,"text":"Onde está localizado o Primeiro Chakra (Muladhara)?","options":["Na base da coluna vertebral (cóccix / períneo)","Dois dedos abaixo do umbigo","Na região do coração","No topo da cabeça"],"answer":"A"},{"id":3,"text":"Qual é a cor tradicional associada ao Segundo Chakra (Svadhisthana)?","options":["Vermelho","Amarelo","Laranja","Verde"],"answer":"C"},{"id":4,"text":"O Terceiro Chakra (Manipura) está associado a qual elemento da natureza?","options":["Terra","Água","Fogo","Ar"],"answer":"C"},{"id":5,"text":"Qual é o nome do Quarto Chakra, situado no centro do peito, e qual sua cor correspondente?","options":["Muladhara - Vermelho","Anahata - Verde (ou Rosa)","Vishuddha - Azul Claro","Ajna - Índigo"],"answer":"B"},{"id":6,"text":"O Quinto Chakra (Vishuddha) rege primariamente qual sentido e função do corpo?","options":["Visão e intuição","Audição, comunicação e expressão","Paladar e digestão","Olfato e instinto de sobrevivência"],"answer":"B"},{"id":7,"text":"Onde se localiza o Sexto Chakra (Ajna), comumente conhecido como o \"Terceiro Olho\"?","options":["Na garganta","No centro do cérebro, na altura do entrecenho","Acima da coroa da cabeça","No plexo solar"],"answer":"B"},{"id":8,"text":"Qual é a principal característica espiritual atribuída ao Sétimo Chakra (Sahasrara)?","options":["Conexão com o Divino, consciência cósmica e transcendência","Poder pessoal e força de vontade","Paixão, criatividade e sexualidade","Amor incondicional e compaixão"],"answer":"A"},{"id":9,"text":"O Muladhara (Chakra Raiz) está energeticamente ligado a qual glândula endócrina?","options":["Glândula pineal","Glândula tireoide","Glândulas suprarrenais (adrenais)","Pâncreas"],"answer":"C"},{"id":10,"text":"Qual é o elemento associado ao Svadhisthana (Chakra Sacro)?","options":["Fogo","Terra","Água","Éter (Espaço)"],"answer":"C"},{"id":11,"text":"O Manipura (Chakra do Plexo Solar) governa principalmente qual área do corpo físico?","options":["Sistema digestivo e metabolismo","Sistema respiratório e pulmões","Articulações e ossos","Sistema circulatório e coração"],"answer":"A"},{"id":12,"text":"O Anahata (Chakra do Coração) está associado a qual glândula endócrina?","options":["Pituitária","Timo","Tireoide","Gônadas"],"answer":"B"},{"id":13,"text":"Qual é o elemento natural regido pelo Vishuddha (Chakra da Garganta)?","options":["Fogo","Terra","Água","Éter ou Akasha (Espaço)"],"answer":"D"},{"id":14,"text":"O Ajna (Terceiro Olho) está biologicamente relacionado a qual glândula mestre do cérebro?","options":["Glândula Pineal","Glândula Hipófise (Pituitária)","Hipotálamo","Amígdala cerebral"],"answer":"B"},{"id":15,"text":"Qual cor e qual mantra semente (bija mantra) estão associados ao Chakra Raiz (Muladhara)?","options":["Vermelho - Mantra LAM","Laranja - Mantra VAM","Amarelo - Mantra RAM","Verde - Mantra YAM"],"answer":"A"},{"id":16,"text":"O que pode indicar um excesso de energia ou hiperatividade no Chakra Raiz (Muladhara)?","options":["Medo excessivo, insegurança e falta de aterramento","Materialismo extremo, ganância, rigidez e apego excessivo ao controle","Timidez profunda e falta de energia física","Desapego total dos bens materiais"],"answer":"B"},{"id":17,"text":"Quando o Svadhisthana (Chakra Sacro) está bloqueado, quais sentimentos costumam surgir na pessoa?","options":["Excesso de impulsividade e dependência emocional","Falta de criatividade, repressão emocional, culpa e rigidez nos relacionamentos","Raiva descontrolada e autoritarismo","Dificuldade de fala e expressão oral"],"answer":"B"},{"id":18,"text":"Um desequilíbrio no Manipura (Plexo Solar) frequentemente se manifesta na psicologia da pessoa como:","options":["Baixa autoestima, sensação de impotência ou, no extremo, comportamento tirânico e controlador","Incapacidade de amar o próximo","Ilusões e perda total de contato com a realidade física","Timidez e medo de falar em público"],"answer":"A"},{"id":19,"text":"Como se manifesta o bloqueio emocional do Anahata (Chakra do Coração)?","options":["Dificuldade em estabelecer limites pessoais","Frieza emocional, isolamento, rancor, dificuldade de perdoar e medo de rejeição","Necessidade constante de validação externa","Ansiedade generalizada e insônia crônica"],"answer":"B"},{"id":20,"text":"Problemas crônicos de garganta, medo de falar a própria verdade e timidez excessiva estão ligados a disfunções em qual chakra?","options":["Manipura","Anahata","Vishuddha","Sahasrara"],"answer":"C"},{"id":21,"text":"Dores de cabeça frequentes na região da testa, pesadelos recorrentes ou confusão mental crônica podem ser sinais de desequilíbrio em qual centro sutil?","options":["Chakra Sacro","Terceiro Olho (Ajna)","Chakra Raiz","Chakra da Coroa"],"answer":"B"},{"id":22,"text":"A sensação de desconexão espiritual, niilismo profundo, apatia existencial e falta de propósito na vida estão fortemente associadas ao bloqueio de qual chakra?","options":["Sahasrara (Coroa)","Anahata (Coração)","Svadhisthana (Sacro)","Manipura (Plexo Solar)"],"answer":"A"},{"id":23,"text":"Qual das práticas abaixo é amplamente utilizada para harmonizar e desbloquear o Chakra do Plexo Solar (Manipura)?","options":["Banhos de imersão prolongados na água fria","Práticas de respiração focadas no fogo (como Agni Sara ou Kapalabhati) e exposição consciente ao sol","O uso exclusivo de pedras da cor azul escura","Práticas de silêncio absoluto por dias"],"answer":"B"},{"id":24,"text":"Na tradição tântrica, qual canal energético sutil principal (Nadi) corre pelo lado esquerdo da coluna, representando a energia lunar e feminina (Ida)?","options":["Pingala","Sushumna","Ida","Kundalini"],"answer":"C"},{"id":25,"text":"Qual é o nome do canal energético central (Nadi) que serve de eixo principal para a ascensão da Kundalini ao longo da coluna vertebral?","options":["Ida","Pingala","Sushumna","Vajra"],"answer":"C"},{"id":26,"text":"Qual é a função primária do bija mantra \"OM\" ou do silêncio meditativo na prática com os chakras?","options":["Ativar exclusivamente o chakra do plexo solar","Elevar a vibração e integrar a consciência de todos os centros de energia, com foco especial no Sahasrara e Ajna","Estimular o instinto de sobrevivência física","Desenvolver força muscular nos membros"],"answer":"B"},{"id":27,"text":"Na cristaloterapia, qual gema é comumente utilizada para alinhar e abrir o Quarto Chakra (Anahata)?","options":["Turmalina Negra","Quartzo Rosa ou Esmeralda","Jaspe Vermelho","Ametista"],"answer":"B"},{"id":28,"text":"O que significa dizer que os chakras giram no sentido horário ou anti-horário?","options":["Indica se o chakra está absorvendo energia (girando para dentro/sentido específico) ou irradiando/limpando energia, variando conforme o gênero e a tradição de estudo sutil","Mostra a velocidade exata do batimento cardíaco da pessoa","É apenas uma metáfora visual sem aplicação prática","Significa que o chakra mudou de cor permanentemente"],"answer":"A"},{"id":29,"text":"Qual é a relação entre os chakras e o sistema de corpos sutis (como o corpo etérico, astral e mental)?","options":["Os chakras funcionam como portais ou pontos de transdução que distribuem a energia (prana) entre os campos sutis e o corpo físico","Os chakras existem apenas no cérebro físico e desaparecem após o sono","Os chakras não têm nenhuma relação com os corpos sutis","Os chakras controlam apenas os ossos e os músculos densos"],"answer":"A"},{"id":30,"text":"Qual é o objetivo final do despertar e harmonização equilibrada de todos os 7 chakras principais no yoga e na filosofia oriental?","options":["Obter superpoderes físicos imediatos","Alcançar o autoconhecimento profundo, a liberação espiritual (moksha/iluminação) e a integração plena entre matéria e espírito","Isolar o indivíduo do convívio social","Aumentar a imunidade contra gripes e resfriados"],"answer":"B"}];
+        let quizChakrasIndice = 0;
+        let quizChakrasRespostas = {};
+
+        function criarBotaoQuizChakras(texto, classes) {
+            const botao = document.createElement('button');
+            botao.type = 'button';
+            botao.textContent = texto;
+            botao.className = classes || 'px-4 py-2 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm transition';
+            return botao;
+        }
+
+        function abrirQuizChakras() {
+            const titulo = document.getElementById('titulo-aula');
+            const raiz = document.getElementById('texto-aula');
+            if (!titulo || !raiz) return;
+            titulo.textContent = 'Quiz dos 7 Chakras';
+            quizChakrasIndice = 0;
+            quizChakrasRespostas = {};
+            raiz.innerHTML = '';
+            const app = document.createElement('section');
+            app.id = 'chakra-quiz-root';
+            app.className = 'max-w-3xl mx-auto bg-white dark:bg-darkBlue-800 border border-slate-200 dark:border-darkBlue-700 rounded-2xl p-5 sm:p-8 shadow-md';
+            raiz.appendChild(app);
+            renderizarQuestaoQuizChakras();
+        }
+
+        function renderizarQuestaoQuizChakras() {
+            const app = document.getElementById('chakra-quiz-root');
+            const questao = PERGUNTAS_QUIZ_CHAKRAS[quizChakrasIndice];
+            if (!app || !questao) return;
+            app.replaceChildren();
+            const cabecalho = document.createElement('div');
+            cabecalho.className = 'flex items-center justify-between gap-3 mb-5';
+            const rotulo = document.createElement('span');
+            rotulo.className = 'text-xs font-bold tracking-wide uppercase text-amber-600 dark:text-brandYellow';
+            rotulo.textContent = `Questão ${quizChakrasIndice + 1} de ${PERGUNTAS_QUIZ_CHAKRAS.length}`;
+            const progresso = document.createElement('span');
+            progresso.className = 'text-xs text-slate-500 dark:text-slate-400';
+            progresso.textContent = `${Math.round(((quizChakrasIndice + 1) / PERGUNTAS_QUIZ_CHAKRAS.length) * 100)}%`;
+            cabecalho.append(rotulo, progresso);
+            const barra = document.createElement('div');
+            barra.className = 'h-2 rounded-full overflow-hidden bg-slate-200 dark:bg-darkBlue-700 mb-6';
+            const preenchimento = document.createElement('div');
+            preenchimento.className = 'h-full bg-amber-500 transition-all duration-300';
+            preenchimento.style.width = `${(quizChakrasIndice / PERGUNTAS_QUIZ_CHAKRAS.length) * 100}%`;
+            barra.appendChild(preenchimento);
+            const enunciado = document.createElement('h3');
+            enunciado.className = 'text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed';
+            enunciado.textContent = questao.text;
+            const opcoes = document.createElement('div');
+            opcoes.className = 'mt-5';
+            const letras = ['A', 'B', 'C', 'D'];
+            questao.options.forEach((opcao, indice) => {
+                const botao = criarBotaoQuizChakras(`${letras[indice]}. ${opcao}`, 'chakra-quiz-option');
+                botao.addEventListener('click', () => responderQuizChakras(letras[indice], botao));
+                opcoes.appendChild(botao);
+            });
+            const aviso = document.createElement('p');
+            aviso.id = 'chakra-quiz-aviso';
+            aviso.className = 'min-h-6 mt-4 text-sm font-medium';
+            const introducao = document.createElement('div');
+            introducao.className = 'mb-6 rounded-xl border border-amber-200 dark:border-brandYellow/30 bg-amber-50 dark:bg-brandYellow/10 p-4 text-sm leading-relaxed text-slate-700 dark:text-slate-200';
+            const mensagemInicial = [
+                'Parabéns por concluir todos os módulos! Espero que você tenha prestado atenção e anotado os pontos principais, pois se chegou até aqui, a sua evolução é evidente.',
+                'Agora chegou o momento de colocar todo o seu aprendizado à prova! Para garantir a sua aprovação e emitir o seu certificado, você precisará alcançar um aproveitamento mínimo de 80% na avaliação.',
+                'Revise suas anotações com calma e, quando estiver pronto, inicie o teste.',
+                'Desejo a você muito sucesso!'
+            ];
+            mensagemInicial.forEach(paragrafo => {
+                const p = document.createElement('p');
+                p.className = 'mb-3 last:mb-0';
+                p.textContent = paragrafo;
+                introducao.appendChild(p);
+            });
+            // A mensagem é exibida apenas ao abrir o quiz, acima da primeira pergunta.
+            if (quizChakrasIndice === 0) app.append(cabecalho, barra, introducao, enunciado, opcoes, aviso);
+            else app.append(cabecalho, barra, enunciado, opcoes, aviso);
+        }
+
+        function responderQuizChakras(resposta, botaoSelecionado) {
+            if (quizChakrasRespostas[PERGUNTAS_QUIZ_CHAKRAS[quizChakrasIndice].id]) return;
+            const questao = PERGUNTAS_QUIZ_CHAKRAS[quizChakrasIndice];
+            quizChakrasRespostas[questao.id] = resposta;
+            const botoes = document.querySelectorAll('#chakra-quiz-root .chakra-quiz-option');
+            botoes.forEach((botao, indice) => {
+                botao.disabled = true;
+                if (['A', 'B', 'C', 'D'][indice] === questao.answer) botao.classList.add('is-correct');
+            });
+            if (resposta !== questao.answer) botaoSelecionado.classList.add('is-wrong');
+            const aviso = document.getElementById('chakra-quiz-aviso');
+            aviso.textContent = resposta === questao.answer ? 'Resposta correta.' : `A resposta correta é a alternativa ${questao.answer}.`;
+            aviso.className = `min-h-6 mt-4 text-sm font-bold ${resposta === questao.answer ? 'text-emerald-600 dark:text-emerald-400' : 'text-red-600 dark:text-red-400'}`;
+            window.setTimeout(() => {
+                quizChakrasIndice++;
+                if (quizChakrasIndice >= PERGUNTAS_QUIZ_CHAKRAS.length) finalizarQuizChakras();
+                else renderizarQuestaoQuizChakras();
+            }, 900);
+        }
+
+        async function finalizarQuizChakras() {
+            const app = document.getElementById('chakra-quiz-root');
+            if (!app) return;
+            const total = PERGUNTAS_QUIZ_CHAKRAS.length;
+            const acertos = PERGUNTAS_QUIZ_CHAKRAS.filter(q => quizChakrasRespostas[q.id] === q.answer).length;
+            const percentual = Math.round((acertos / total) * 100);
+            app.replaceChildren();
+            const titulo = document.createElement('h3');
+            titulo.className = 'text-2xl font-bold text-slate-900 dark:text-white text-center';
+            titulo.textContent = 'Quiz concluído';
+            const nota = document.createElement('p');
+            nota.className = 'mt-3 text-center text-lg text-slate-700 dark:text-slate-200';
+            nota.textContent = `Você acertou ${acertos} de ${total} questões (${percentual}%).`;
+            const mensagem = document.createElement('p');
+            mensagem.className = 'mt-2 text-center text-sm text-slate-500 dark:text-slate-400';
+            mensagem.textContent = percentual >= 80 ? 'Excelente aproveitamento.' : percentual >= 60 ? 'Bom resultado. Revise os pontos que considerar necessários.' : 'Revise as aulas e tente novamente para reforçar o aprendizado.';
+            const acoes = document.createElement('div');
+            acoes.className = 'mt-6 flex flex-wrap gap-3 justify-center no-print';
+            const reiniciar = criarBotaoQuizChakras('Refazer quiz');
+            reiniciar.addEventListener('click', abrirQuizChakras);
+            acoes.appendChild(reiniciar);
+            if (percentual >= 80) {
+                const certificado = criarBotaoQuizChakras('Gerar certificado', 'px-4 py-2 rounded-lg bg-violet-700 hover:bg-violet-800 text-white font-semibold text-sm transition');
+                certificado.addEventListener('click', () => exibirCertificadoQuizChakras(acertos, total, percentual));
+                acoes.appendChild(certificado);
+            }
+            app.append(titulo, nota, mensagem, acoes);
+            if (usuarioAtual) {
+                try {
+                    await window.fb.addDoc(window.fb.collection(db, 'resultadosQuiz'), {
+                        uid: usuarioAtual.uid, nome: usuarioAtual.nome, modulo: 'Quiz dos 7 Chakras',
+                        pontuacao: acertos, totalPerguntas: total, porcentagem: percentual,
+                        dataHora: window.fb.serverTimestamp()
+                    });
+                } catch (err) { console.error('Erro ao registrar resultado do quiz de chakras:', err); }
+            }
+        }
+
+        function exibirCertificadoQuizChakras(acertos, total, percentual) {
+            const app = document.getElementById('chakra-quiz-root');
+            if (!app) return;
+            const nome = usuarioAtual?.nome || 'Participante';
+            app.replaceChildren();
+            const certificado = document.createElement('section');
+            certificado.className = 'chakra-certificate';
+            const selo = document.createElement('div');
+            selo.className = 'mx-auto mb-5 w-20 h-20 rounded-full border-4 border-amber-600 bg-amber-100 grid place-items-center text-3xl';
+            selo.textContent = '✦';
+            const subtitulo = document.createElement('p');
+            subtitulo.className = 'uppercase tracking-[0.25em] text-xs font-bold text-amber-800';
+            subtitulo.textContent = 'Portal de Estudos';
+            const titulo = document.createElement('h2');
+            titulo.className = 'mt-3 text-3xl font-serif font-bold';
+            titulo.textContent = 'Certificado de Conclusão';
+            const texto = document.createElement('p');
+            texto.className = 'max-w-xl mx-auto mt-6 leading-relaxed';
+            texto.textContent = `Certificamos que ${nome} concluiu o Quiz dos 7 Chakras com ${percentual}% de aproveitamento, obtendo ${acertos} de ${total} acertos.`;
+            const data = document.createElement('p');
+            data.className = 'mt-6 text-sm';
+            data.textContent = `Emitido em ${new Date().toLocaleDateString('pt-BR')}`;
+            certificado.append(selo, subtitulo, titulo, texto, data);
+            const acoes = document.createElement('div');
+            acoes.className = 'mt-6 text-center no-print';
+            const imprimir = criarBotaoQuizChakras('Imprimir certificado');
+            imprimir.addEventListener('click', () => window.print());
+            acoes.appendChild(imprimir);
+            app.append(certificado, acoes);
+        }
+
     </script>
 </body>
 </html>
-
 
