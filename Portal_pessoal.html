@@ -1156,11 +1156,11 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8 relative z-10">
             <div class="mural-card-glow rounded-2xl p-4">
                 <div class="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 font-semibold">Seguidores</div>
-                <div id="mural-kpi-seguidores" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-brandYellow mt-1">128</div>
+                <div id="mural-kpi-seguidores" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-brandYellow mt-1"></div>
             </div>
             <div class="mural-card-glow rounded-2xl p-4">
                 <div class="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 font-semibold">Membros Ativos</div>
-                <div id="mural-kpi-membros" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1">24</div>
+                <div id="mural-kpi-membros" class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1"></div>
             </div>
             <div class="mural-card-glow rounded-2xl p-4">
                 <div class="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 font-semibold">Perguntas no Mural</div>
@@ -1188,7 +1188,7 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
             <!-- Formulário rápido de publicação -->
             <form onsubmit="publicarNoMural(event)" class="grid grid-cols-1 md:grid-cols-12 gap-3">
                 <div class="md:col-span-3">
-                    <input id="mural-autor" type="text" required placeholder="Seu nome ou @handle" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-white dark:bg-darkBlue-800 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
+                    <input id="mural-autor" type="text" readonly aria-label="Seu nome" title="Publicado com o nome do seu cadastro" placeholder="Seu nome" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-white dark:bg-darkBlue-800 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
                 </div>
                 <div class="md:col-span-2">
                     <select id="mural-tipo" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-white dark:bg-darkBlue-800 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
@@ -1198,7 +1198,7 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
                     </select>
                 </div>
                 <div class="md:col-span-5">
-                    <input id="mural-texto" type="text" required placeholder="Escreva sua dúvida de estudo, insight ou convite de debate..." class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-white dark:bg-darkBlue-800 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
+                    <input id="mural-texto" type="text" required maxlength="2000" placeholder="Escreva sua dúvida de estudo, insight ou convite de debate..." class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-white dark:bg-darkBlue-800 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
                 </div>
                 <div class="md:col-span-2">
                     <button type="submit" class="w-full py-2.5 px-4 rounded-xl font-bold text-sm bg-amber-500 hover:bg-amber-400 text-slate-950 transition shadow">
@@ -1220,7 +1220,7 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
                         <span>🛡️</span> Central de Permissões e Convites (Consentimento Exigido)
                     </h3>
                     <p class="text-xs sm:text-sm text-slate-300">
-                        Ninguém é adicionado sem solicitação ou aceite de convite. O aluno pode convidar; a aprovação fica a cargo dos administradores (Tiago e Bruno).
+                        Ninguém é adicionado sem solicitação ou aceite de convite. O aluno pode convidar; a aprovação fica a cargo dos administradores.
                     </p>
                 </div>
                 <button onclick="copiarLinkConvitePortal()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-400/40 hover:bg-amber-500/30 transition">
@@ -1281,15 +1281,15 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
             </div>
             <div>
                 <label class="block text-xs font-semibold uppercase text-slate-500 dark:text-slate-400 mb-1">Nome ou @handle da pessoa</label>
-                <input id="perm-nome" type="text" required placeholder="Ex.: Ana Clara (@anaclara)" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
+                <input id="perm-nome" type="text" required maxlength="120" placeholder="Ex.: Ana Clara (@anaclara)" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
             </div>
             <div>
                 <label class="block text-xs font-semibold uppercase text-slate-500 dark:text-slate-400 mb-1">E-mail ou contato para aceite</label>
-                <input id="perm-contato" type="text" required placeholder="Ex.: ana@exemplo.com" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
+                <input id="perm-contato" type="text" required maxlength="160" placeholder="Ex.: ana@exemplo.com" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white">
             </div>
             <div>
                 <label class="block text-xs font-semibold uppercase text-slate-500 dark:text-slate-400 mb-1">Motivo / Trilha de estudo</label>
-                <textarea id="perm-motivo" rows="3" required placeholder="Ex.: Participar do grupo de estudo e responder dúvidas no mural." class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white"></textarea>
+                <textarea id="perm-motivo" rows="3" required maxlength="1000" placeholder="Ex.: Participar do grupo de estudo e responder dúvidas no mural." class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-darkBlue-900 border border-slate-300 dark:border-darkBlue-600 text-slate-900 dark:text-white"></textarea>
             </div>
             <label class="flex items-start gap-2.5 text-xs text-slate-600 dark:text-slate-300">
                 <input id="perm-consentimento" type="checkbox" required class="mt-0.5 rounded border-slate-400">
@@ -1335,7 +1335,7 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
         } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-auth.js";
         import {
             getFirestore, collection, doc, setDoc, addDoc, getDoc, getDocs, updateDoc, deleteDoc, writeBatch,
-            serverTimestamp, query, orderBy, limit
+            serverTimestamp, query, where, orderBy, limit, arrayUnion, arrayRemove
         } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore.js";
 
         const firebaseConfig = {
@@ -1361,7 +1361,7 @@ Nosso objetivo é ser um refúgio de conhecimento e luz, onde possamos caminhar 
             signInWithEmailAndPassword, signOut, onAuthStateChanged,
             createUserWithEmailAndPassword, sendPasswordResetEmail,
             collection, doc, setDoc, addDoc, getDoc, getDocs, updateDoc, deleteDoc, writeBatch,
-            serverTimestamp, query, orderBy, limit
+            serverTimestamp, query, where, orderBy, limit, arrayUnion, arrayRemove
         };
 
         window.dispatchEvent(new Event('firebase-ready'));
@@ -2492,10 +2492,43 @@ const CAPAS_PORTAL = {
             return new Set(Array.isArray(mapa[cursoId]) ? mapa[cursoId].map(String) : []);
         }
 
+        // Progresso no Firestore (progresso/{uid}); o navegador guarda uma cópia para abrir rápido.
+        async function salvarProgressoNoBanco(dados) {
+            if (!usuarioAtual?.uid) return;
+            try {
+                await window.fb.setDoc(window.fb.doc(db, 'progresso', usuarioAtual.uid),
+                    { ...dados, atualizadoEm: window.fb.serverTimestamp() }, { merge: true });
+            } catch (err) {
+                console.error('Erro ao salvar o progresso:', err);
+            }
+        }
+
+        async function carregarProgressoDoBanco() {
+            try {
+                const snap = await window.fb.getDoc(window.fb.doc(db, 'progresso', usuarioAtual.uid));
+                const chaveConcluidas = chaveLocalDoUsuario('portal_aulas_concluidas_v1');
+                const chaveUltima = chaveLocalDoUsuario('portal_ultima_aula_v1');
+                if (snap.exists()) {
+                    const dados = snap.data();
+                    localStorage.setItem(chaveConcluidas, JSON.stringify(dados.concluidas || {}));
+                    if (dados.ultimaAula?.cursoId) localStorage.setItem(chaveUltima, JSON.stringify(dados.ultimaAula));
+                    return;
+                }
+                const concluidas = lerJsonLocal(chaveConcluidas, {});
+                const ultimaAula = lerJsonLocal(chaveUltima, null);
+                if (Object.keys(concluidas).length || ultimaAula?.cursoId) {
+                    await salvarProgressoNoBanco({ concluidas, ...(ultimaAula?.cursoId ? { ultimaAula } : {}) });
+                }
+            } catch (err) {
+                console.error('Erro ao carregar o progresso:', err);
+            }
+        }
+
         function salvarAulasConcluidas(cursoId, concluidas) {
             const mapa = obterMapaAulasConcluidas();
             mapa[cursoId] = Array.from(concluidas);
             try { localStorage.setItem(chaveLocalDoUsuario('portal_aulas_concluidas_v1'), JSON.stringify(mapa)); } catch (err) {}
+            salvarProgressoNoBanco({ concluidas: { [cursoId]: mapa[cursoId] } });
         }
 
         function moduloLiberadoParaUsuario(modulo, usuario = usuarioAtual) {
@@ -2533,12 +2566,9 @@ const CAPAS_PORTAL = {
         }
 
         function salvarUltimaAula(info) {
-            try {
-                localStorage.setItem(chaveLocalDoUsuario('portal_ultima_aula_v1'), JSON.stringify({
-                    ...info,
-                    atualizadoEm: Date.now()
-                }));
-            } catch (err) {}
+            const ultimaAula = { ...info, atualizadoEm: Date.now() };
+            try { localStorage.setItem(chaveLocalDoUsuario('portal_ultima_aula_v1'), JSON.stringify(ultimaAula)); } catch (err) {}
+            salvarProgressoNoBanco({ ultimaAula });
         }
 
         function fecharPopupContinuar() {
@@ -2879,7 +2909,7 @@ const CAPAS_PORTAL = {
             document.getElementById('pause-tarot-button').classList.remove('hidden');
             if (window.aplicarAvatarPortal) window.aplicarAvatarPortal(usuario);
 
-            await carregarAvisos();
+            await Promise.all([carregarAvisos(), carregarProgressoDoBanco()]);
             aplicarTamanhoFonteAula();
             renderizarAvisos();
             exibirModulos(usuario);
@@ -2900,9 +2930,26 @@ const CAPAS_PORTAL = {
             if (window.renderizarSocialPortal) window.renderizarSocialPortal();
         }
 
-        function renderizarTabelaHistoricoAluno(usuario) {
+        // Histórico do próprio aluno, vindo do banco; se falhar, usa o que há neste navegador.
+        async function carregarHistoricoAluno(usuario) {
+            try {
+                const snap = await window.fb.getDocs(window.fb.query(
+                    window.fb.collection(db, 'resultadosQuiz'), window.fb.where('uid', '==', usuario.uid)));
+                return snap.docs.map(d => d.data())
+                    .sort((a, b) => (a.dataHora?.toMillis?.() || 0) - (b.dataHora?.toMillis?.() || 0))
+                    .map(r => ({
+                        modulo: escaparHtml(r.modulo || ''), acertos: Number(r.pontuacao) || 0, total: Number(r.totalPerguntas) || 0,
+                        data: r.dataHora?.toDate ? r.dataHora.toDate().toLocaleString('pt-BR') : ''
+                    }));
+            } catch (err) {
+                console.error('Erro ao carregar o histórico de quizzes:', err);
+                return historicoQuizzes.filter(h => h.emailAluno === usuario.email);
+            }
+        }
+
+        async function renderizarTabelaHistoricoAluno(usuario) {
             const tbody = document.getElementById('tabela-meu-historico-quiz');
-            const registrosDoAluno = historicoQuizzes.filter(h => h.emailAluno === usuario.email);
+            const registrosDoAluno = await carregarHistoricoAluno(usuario);
 
             if (registrosDoAluno.length === 0) {
                 tbody.innerHTML = `<tr><td colspan="3" class="px-4 py-4 text-center text-slate-400 text-xs">Nenhum quiz respondido ainda.</td></tr>`;
@@ -4808,9 +4855,6 @@ const CAPAS_PORTAL = {
                     data: dataAtual
                 });
                 localStorage.setItem('portal_historico_quizzes', JSON.stringify(historicoQuizzes));
-                if (!usuarioAtual.isAdmin) {
-                    renderizarTabelaHistoricoAluno(usuarioAtual);
-                }
 
                 // Registro definitivo no Firestore (histórico completo, uma tentativa = um documento novo).
                 try {
@@ -4823,6 +4867,7 @@ const CAPAS_PORTAL = {
                         porcentagem: Math.round(porcentagemFinal),
                         dataHora: window.fb.serverTimestamp()
                     });
+                    if (!usuarioAtual.isAdmin) renderizarTabelaHistoricoAluno(usuarioAtual);
                 } catch (err) {
                     console.error('Erro ao salvar resultado do quiz no Firestore:', err);
                 }
@@ -5091,6 +5136,7 @@ const CAPAS_PORTAL = {
                         pontuacao: acertos, totalPerguntas: total, porcentagem: percentual,
                         dataHora: window.fb.serverTimestamp()
                     });
+                    if (!usuarioAtual.isAdmin) renderizarTabelaHistoricoAluno(usuarioAtual);
                 } catch (err) { console.error('Erro ao registrar resultado do quiz de chakras:', err); }
             }
         }
@@ -5130,94 +5176,25 @@ const CAPAS_PORTAL = {
 
 <script>
 (function() {
-    const STORAGE_KEY_MURAL = 'portal_mural_interativo_v1';
-    const STORAGE_KEY_SOCIAL = 'portal_social_stats_v1';
     let filtroAtual = 'todos';
 
-    const dadosIniciaisMural = [
-        {
-            id: 'p1',
-            autor: 'Lucas (@lucas_estuda)',
-            tipo: 'pergunta',
-            texto: 'Qual a melhor forma de revisar os conceitos das primeiras aulas sem perder o ritmo semanal?',
-            votos: 14,
-            fixado: true,
-            respostas: [
-                { autor: 'Admin', texto: 'Faça 15 min de resumo ativo + 1 pergunta no mural antes de avançar.' }
-            ],
-            criadoEm: 'Hoje'
-        },
-        {
-            id: 'p2',
-            autor: 'Marina (@marina_notas)',
-            tipo: 'resumo',
-            texto: 'Montei um mapa mental conectando o glossário com os quizzes — quem quiser trocar feedback, comenta aqui!',
-            votos: 9,
-            fixado: false,
-            respostas: [],
-            criadoEm: 'Ontem'
-        },
-        {
-            id: 'p3',
-            autor: 'Rafael (@rafa_dev)',
-            tipo: 'desafio',
-            texto: 'Desafio relâmpago: explique em 2 frases um termo do glossário para um novato.',
-            votos: 11,
-            fixado: false,
-            respostas: [],
-            criadoEm: '2d'
-        }
-    ];
+    let posts = [];
+    let pedidos = [];
+    let social = { seguindo: false, seguidores: 0, membros: null };
+    let muralComErro = false;
+    let cargaMural = 0;
 
-    const dadosIniciaisSocial = {
-        seguindo: false,
-        seguidores: 128,
-        membros: 24,
-        pedidos: [
-            { id: 'req1', modo: 'solicitar', nome: 'Camila (@camila_read)', contato: 'camila@exemplo.com', motivo: 'Estudar em grupo e tirar dúvidas.', status: 'pendente' },
-            { id: 'req2', modo: 'convidar', nome: 'Pedro (@pedro_labs)', contato: 'pedro@exemplo.com', motivo: 'Indicação de colega para debates.', status: 'pendente' }
-        ]
-    };
-
-    function carregarMural() {
-        try {
-            const raw = localStorage.getItem(STORAGE_KEY_MURAL);
-            if (!raw) {
-                localStorage.setItem(STORAGE_KEY_MURAL, JSON.stringify(dadosIniciaisMural));
-                return [...dadosIniciaisMural];
-            }
-            return JSON.parse(raw);
-        } catch (e) {
-            return [...dadosIniciaisMural];
-        }
-    }
-
-    function salvarMural(lista) {
-        localStorage.setItem(STORAGE_KEY_MURAL, JSON.stringify(lista));
-    }
-
-    function carregarSocial() {
-        try {
-            const raw = localStorage.getItem(STORAGE_KEY_SOCIAL);
-            if (!raw) {
-                localStorage.setItem(STORAGE_KEY_SOCIAL, JSON.stringify(dadosIniciaisSocial));
-                return JSON.parse(JSON.stringify(dadosIniciaisSocial));
-            }
-            return JSON.parse(raw);
-        } catch (e) {
-            return JSON.parse(JSON.stringify(dadosIniciaisSocial));
-        }
-    }
-
-    function salvarSocial(stats) {
-        localStorage.setItem(STORAGE_KEY_SOCIAL, JSON.stringify(stats));
+    function escapeHtml(str) {
+        return String(str || '').replace(/[&<>"']/g, s => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }[s]));
     }
 
     function usuarioPortalAtual() {
         return window.obterUsuarioAtualPortal ? window.obterUsuarioAtualPortal() : null;
     }
 
-    // Só os administradores (Tiago e Bruno) aprovam ou recusam pedidos/convites.
+    // Só os administradores aprovam ou recusam pedidos/convites (as regras do Firestore conferem).
     function podeAprovarPedidosPortal() {
         const usuario = usuarioPortalAtual();
         if (!usuario) return false;
@@ -5227,18 +5204,84 @@ const CAPAS_PORTAL = {
     }
     window.podeAprovarPedidosPortal = podeAprovarPedidosPortal;
 
-    function pedidoDoUsuarioAtual(pedido, usuario) {
-        if (!pedido || !usuario) return false;
-        if (pedido.solicitanteUid && usuario.uid && pedido.solicitanteUid === usuario.uid) return true;
-        const emailPedido = String(pedido.solicitanteEmail || '').trim().toLowerCase();
-        const emailUsuario = String(usuario.email || '').trim().toLowerCase();
-        return Boolean(emailPedido && emailUsuario && emailPedido === emailUsuario);
+    const colecao = nome => window.fb.collection(window.fb.db, nome);
+    const documento = (nome, id) => window.fb.doc(window.fb.db, nome, id);
+
+    function dataDoPost(valor) {
+        return valor && typeof valor.toDate === 'function'
+            ? valor.toDate().toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' })
+            : 'Agora';
     }
 
-    function escapeHtml(str) {
-        return String(str || '').replace(/[&<>"']/g, s => ({
-            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-        }[s]));
+    async function carregarMural() {
+        const fb = window.fb;
+        const [snapPosts, snapRespostas] = await Promise.all([
+            fb.getDocs(fb.query(colecao('mural'), fb.orderBy('criadoEm', 'desc'), fb.limit(100))),
+            fb.getDocs(fb.query(colecao('muralRespostas'), fb.orderBy('criadoEm', 'desc'), fb.limit(500)))
+        ]);
+        const respostas = {};
+        snapRespostas.docs.forEach(d => {
+            const r = { id: d.id, ...d.data() };
+            (respostas[r.postId] = respostas[r.postId] || []).unshift(r);
+        });
+        return snapPosts.docs.map(d => ({ id: d.id, curtidas: [], ...d.data(), respostas: respostas[d.id] || [] }));
+    }
+
+    async function carregarSocial(usuario, admin) {
+        const fb = window.fb;
+        const consultaPedidos = admin
+            ? fb.query(colecao('pedidosPortal'), fb.orderBy('criadoEm', 'desc'), fb.limit(200))
+            : fb.query(colecao('pedidosPortal'), fb.where('solicitanteUid', '==', usuario.uid));
+        const [snapSeguidores, snapPedidos, snapUsuarios] = await Promise.all([
+            fb.getDocs(colecao('seguidores')),
+            fb.getDocs(consultaPedidos),
+            admin ? fb.getDocs(colecao('usuarios')) : null
+        ]);
+        return {
+            social: {
+                seguindo: snapSeguidores.docs.some(d => d.id === usuario.uid),
+                seguidores: snapSeguidores.docs.length,
+                membros: snapUsuarios ? snapUsuarios.docs.filter(d => d.data().ativo !== false).length : null
+            },
+            pedidos: snapPedidos.docs.map(d => ({ id: d.id, ...d.data() }))
+        };
+    }
+
+    // Busca tudo no banco e redesenha. Se o usuário trocar durante a carga, a resposta antiga é descartada.
+    async function atualizarMural() {
+        const usuario = usuarioPortalAtual();
+        if (!usuario) return;
+        const carga = ++cargaMural;
+        const [resMural, resSocial] = await Promise.allSettled([
+            carregarMural(),
+            carregarSocial(usuario, podeAprovarPedidosPortal())
+        ]);
+        if (carga !== cargaMural) return;
+        muralComErro = resMural.status === 'rejected';
+        posts = muralComErro ? [] : resMural.value;
+        if (muralComErro) console.error('Erro ao carregar o mural:', resMural.reason);
+        if (resSocial.status === 'fulfilled') {
+            social = resSocial.value.social;
+            pedidos = resSocial.value.pedidos;
+        } else {
+            console.error('Erro ao carregar seguidores e pedidos:', resSocial.reason);
+        }
+        renderizarMural();
+        renderizarSocial();
+    }
+
+    // Executa uma gravação, avisa se falhar e recarrega. Devolve true quando deu certo.
+    async function gravar(acao, mensagemErro) {
+        if (!usuarioPortalAtual()) return false;
+        try {
+            await acao(window.fb);
+        } catch (err) {
+            console.error(mensagemErro, err);
+            alert(mensagemErro);
+            return false;
+        }
+        await atualizarMural();
+        return true;
     }
 
     window.setMuralFiltro = function(filtro) {
@@ -5250,11 +5293,11 @@ const CAPAS_PORTAL = {
     };
 
     window.alternarSeguirPortal = function() {
-        const stats = carregarSocial();
-        stats.seguindo = !stats.seguindo;
-        stats.seguidores += stats.seguindo ? 1 : -1;
-        salvarSocial(stats);
-        renderizarSocial();
+        const usuario = usuarioPortalAtual();
+        return gravar(fb => social.seguindo
+            ? fb.deleteDoc(documento('seguidores', usuario.uid))
+            : fb.setDoc(documento('seguidores', usuario.uid), { criadoEm: fb.serverTimestamp() }),
+            'Não foi possível atualizar agora. Tente novamente.');
     };
 
     function normalizarTextoComparacao(str) {
@@ -5363,24 +5406,17 @@ const CAPAS_PORTAL = {
 
     let pendentePublicacaoMural = null;
 
-    function salvarPostMuralEfetivo({ autor, tipo, texto }) {
-        const posts = carregarMural();
-        posts.unshift({
-            id: 'p_' + Date.now(),
-            autor,
-            tipo,
-            texto,
-            votos: 1,
-            fixado: false,
-            respostas: [],
-            criadoEm: 'Agora'
-        });
-        salvarMural(posts);
+    async function salvarPostMuralEfetivo({ tipo, texto }) {
+        const usuario = usuarioPortalAtual();
+        const ok = await gravar(fb => fb.addDoc(colecao('mural'), {
+            autorUid: usuario.uid, autor: usuario.nome, tipo, texto,
+            curtidas: [], criadoEm: fb.serverTimestamp()
+        }), 'Não foi possível publicar. Tente novamente.');
+        if (!ok) return;
         const inputTexto = document.getElementById('mural-texto');
         if (inputTexto) inputTexto.value = '';
         document.getElementById('mural-aviso-modulo')?.remove();
         pendentePublicacaoMural = null;
-        renderizarMural();
     }
 
     window.confirmarPublicacaoMuralIgnorandoAviso = function() {
@@ -5390,54 +5426,52 @@ const CAPAS_PORTAL = {
     };
 
     window.excluirPostMural = function(id) {
-        if (!confirm('Tem certeza de que deseja apagar esta pergunta/publicação?')) return;
-        const posts = carregarMural().filter(item => String(item.id) !== String(id));
-        salvarMural(posts);
-        renderizarMural();
+        const post = posts.find(item => item.id === id);
+        if (!post || !confirm('Tem certeza de que deseja apagar esta pergunta/publicação?')) return;
+        return gravar(fb => {
+            const lote = fb.writeBatch(fb.db);
+            post.respostas.forEach(r => lote.delete(documento('muralRespostas', r.id)));
+            lote.delete(documento('mural', id));
+            return lote.commit();
+        }, 'Não foi possível apagar a publicação.');
     };
 
     window.publicarNoMural = function(ev) {
         ev.preventDefault();
-        const autor = document.getElementById('mural-autor').value.trim();
         const tipo = document.getElementById('mural-tipo').value;
         const texto = document.getElementById('mural-texto').value.trim();
-        if (!autor || !texto) return;
+        if (!texto) return;
 
         if (tipo === 'pergunta') {
             const matches = verificarConteudoNosModulos(texto);
             if (matches.length > 0) {
-                pendentePublicacaoMural = { autor, tipo, texto };
+                pendentePublicacaoMural = { tipo, texto };
                 mostrarAvisoModuloExistente(texto, matches);
                 return;
             }
         }
 
-        salvarPostMuralEfetivo({ autor, tipo, texto });
+        salvarPostMuralEfetivo({ tipo, texto });
     };
 
     window.votarPostMural = function(id) {
-        const posts = carregarMural();
-        const p = posts.find(item => item.id === id);
-        if (p) {
-            p.votos = (p.votos || 0) + 1;
-            salvarMural(posts);
-            renderizarMural();
-        }
+        const post = posts.find(item => item.id === id);
+        const usuario = usuarioPortalAtual();
+        if (!post || !usuario) return;
+        const jaCurtiu = post.curtidas.includes(usuario.uid);
+        return gravar(fb => fb.updateDoc(documento('mural', id), {
+            curtidas: jaCurtiu ? fb.arrayRemove(usuario.uid) : fb.arrayUnion(usuario.uid)
+        }), 'Não foi possível registrar a curtida.');
     };
 
     window.responderPostMural = function(id) {
         const input = document.getElementById('resp-input-' + id);
-        if (!input) return;
-        const texto = input.value.trim();
-        if (!texto) return;
-        const posts = carregarMural();
-        const p = posts.find(item => item.id === id);
-        if (p) {
-            p.respostas = p.respostas || [];
-            p.respostas.push({ autor: 'Membro', texto });
-            salvarMural(posts);
-            renderizarMural();
-        }
+        const texto = input ? input.value.trim() : '';
+        const usuario = usuarioPortalAtual();
+        if (!texto || !usuario) return;
+        return gravar(fb => fb.addDoc(colecao('muralRespostas'), {
+            postId: id, autorUid: usuario.uid, autor: usuario.nome, texto, criadoEm: fb.serverTimestamp()
+        }), 'Não foi possível enviar a resposta.');
     };
 
     window.abrirModalPermissao = function() {
@@ -5448,52 +5482,39 @@ const CAPAS_PORTAL = {
         document.getElementById('modal-permissao-mural').classList.add('hidden');
     };
 
-    window.enviarPedidoPermissao = function(ev) {
+    window.enviarPedidoPermissao = async function(ev) {
         ev.preventDefault();
+        const form = ev.target;
         const modo = document.getElementById('perm-modo').value;
         const nome = document.getElementById('perm-nome').value.trim();
         const contato = document.getElementById('perm-contato').value.trim();
         const motivo = document.getElementById('perm-motivo').value.trim();
-        if (!nome || !contato || !motivo) return;
-
-        const stats = carregarSocial();
         const solicitante = usuarioPortalAtual();
-        stats.pedidos.unshift({
-            id: 'req_' + Date.now(),
-            modo,
-            nome,
-            contato,
-            motivo,
-            status: 'pendente',
-            solicitanteUid: solicitante ? (solicitante.uid || '') : '',
-            solicitanteEmail: solicitante ? (solicitante.email || '') : '',
-            solicitanteNome: solicitante ? (solicitante.nome || '') : ''
-        });
-        salvarSocial(stats);
-        ev.target.reset();
+        if (!nome || !contato || !motivo || !solicitante) return;
+        const ok = await gravar(fb => fb.addDoc(colecao('pedidosPortal'), {
+            solicitanteUid: solicitante.uid, solicitanteNome: solicitante.nome,
+            modo, nome, contato, motivo, status: 'pendente', criadoEm: fb.serverTimestamp()
+        }), 'Não foi possível enviar o pedido. Tente novamente.');
+        if (!ok) return;
+        form.reset();
         fecharModalPermissao();
-        renderizarSocial();
     };
 
-    window.decidirPedidoPermissao = function(id, acao) {
+    window.decidirPedidoPermissao = async function(id, acao) {
         if (!podeAprovarPedidosPortal()) {
-            alert('A aprovação fica a cargo dos administradores (Tiago e Bruno). O aluno pode convidar, mas não aprovar.');
+            alert('A aprovação fica a cargo dos administradores. O aluno pode convidar, mas não aprovar.');
             return;
         }
         if (acao !== 'aprovar' && acao !== 'recusar') return;
-        const stats = carregarSocial();
-        const req = stats.pedidos.find(r => r.id === id);
+        const req = pedidos.find(r => r.id === id);
         if (!req || req.status !== 'pendente') return;
-        if (acao === 'aprovar') {
-            const ok = confirm(`Confirmar permissão para adicionar ${req.nome} ao portal com consentimento?`);
-            if (!ok) return;
-            req.status = 'aprovado';
-            stats.membros += 1;
-        } else {
-            req.status = 'recusado';
-        }
-        salvarSocial(stats);
-        renderizarSocial();
+        if (acao === 'aprovar' && !confirm(`Confirmar permissão para adicionar ${req.nome} ao portal com consentimento?`)) return;
+        const ok = await gravar(fb => fb.updateDoc(documento('pedidosPortal', id), {
+            status: acao === 'aprovar' ? 'aprovado' : 'recusado',
+            decididoPor: usuarioPortalAtual().uid,
+            decididoEm: fb.serverTimestamp()
+        }), 'Não foi possível salvar a decisão.');
+        if (ok && acao === 'aprovar') alert(`Pedido aprovado. Se ${req.nome} ainda não tem conta, crie em "Gerenciar Alunos".`);
     };
 
     window.copiarLinkConvitePortal = function() {
@@ -5505,7 +5526,10 @@ const CAPAS_PORTAL = {
     };
 
     function renderizarMural() {
-        const posts = carregarMural();
+        const usuario = usuarioPortalAtual();
+        const admin = podeAprovarPedidosPortal();
+        const campoAutor = document.getElementById('mural-autor');
+        if (campoAutor) campoAutor.value = usuario ? usuario.nome : '';
         const busca = (document.getElementById('mural-busca')?.value || '').toLowerCase();
         const grid = document.getElementById('mural-cards-grid');
         if (!grid) return;
@@ -5526,7 +5550,10 @@ const CAPAS_PORTAL = {
         document.getElementById('mural-kpi-posts').textContent = posts.length;
 
         if (!filtrados.length) {
-            grid.innerHTML = '<div class="col-span-full text-center py-8 text-slate-500 dark:text-slate-400 text-sm">Nenhuma publicação encontrada para esse filtro.</div>';
+            const mensagem = muralComErro
+                ? 'Não foi possível carregar o mural agora.'
+                : posts.length ? 'Nenhuma publicação encontrada para esse filtro.' : 'O mural ainda está vazio. Faça a primeira publicação!';
+            grid.innerHTML = `<div class="col-span-full text-center py-8 text-slate-500 dark:text-slate-400 text-sm">${mensagem}</div>`;
             return;
         }
 
@@ -5538,10 +5565,10 @@ const CAPAS_PORTAL = {
                             ${badges[p.tipo] || 'Nota'}
                         </span>
                         <div class="flex items-center gap-2">
-                            <span class="text-xs text-slate-400">${escapeHtml(p.criadoEm)}</span>
-                            <button type="button" onclick="excluirPostMural('${p.id}')" title="Apagar publicação" class="px-2 py-0.5 rounded-lg text-[11px] font-bold bg-rose-500/15 text-rose-600 dark:text-rose-300 hover:bg-rose-500/25 transition">
+                            <span class="text-xs text-slate-400">${dataDoPost(p.criadoEm)}</span>
+                            ${usuario && (admin || p.autorUid === usuario.uid) ? `<button type="button" onclick="excluirPostMural('${p.id}')" title="Apagar publicação" class="px-2 py-0.5 rounded-lg text-[11px] font-bold bg-rose-500/15 text-rose-600 dark:text-rose-300 hover:bg-rose-500/25 transition">
                                 Apagar
-                            </button>
+                            </button>` : ''}
                         </div>
                     </div>
                     <p class="text-sm text-slate-800 dark:text-slate-100 font-medium leading-relaxed mb-3">${escapeHtml(p.texto)}</p>
@@ -5555,7 +5582,7 @@ const CAPAS_PORTAL = {
                 <div>
                     <div class="flex items-center gap-2 mb-2.5">
                         <button onclick="votarPostMural('${p.id}')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-500/20 text-amber-700 dark:text-brandYellow hover:bg-amber-500/30 transition">
-                            ▲ Curtir (${p.votos || 0})
+                            ▲ ${usuario && p.curtidas.includes(usuario.uid) ? 'Curtido' : 'Curtir'} (${p.curtidas.length})
                         </button>
                     </div>
                     <div class="flex gap-1.5">
@@ -5568,14 +5595,14 @@ const CAPAS_PORTAL = {
     }
 
     function renderizarSocial() {
-        const stats = carregarSocial();
-        const usuario = usuarioPortalAtual();
+        const stats = social;
         const admin = podeAprovarPedidosPortal();
-        const pedidosVisiveis = admin
-            ? stats.pedidos
-            : stats.pedidos.filter(r => pedidoDoUsuarioAtual(r, usuario));
+        const pedidosVisiveis = pedidos;
         document.getElementById('mural-kpi-seguidores').textContent = stats.seguidores;
-        document.getElementById('mural-kpi-membros').textContent = stats.membros;
+        // O total de membros só é visível para administradores (as regras não deixam alunos listar contas).
+        const kpiMembros = document.getElementById('mural-kpi-membros');
+        kpiMembros.textContent = stats.membros ?? '';
+        kpiMembros.parentElement.classList.toggle('hidden', stats.membros === null);
         const pendentes = pedidosVisiveis.filter(r => r.status === 'pendente');
         document.getElementById('mural-kpi-pendentes').textContent = pendentes.length;
 
@@ -5615,12 +5642,16 @@ const CAPAS_PORTAL = {
         `).join('');
     }
 
-    window.renderizarSocialPortal = renderizarSocial;
-
-    document.addEventListener('DOMContentLoaded', () => {
+    // Chamado ao abrir o portal: limpa o que era do usuário anterior e busca no banco.
+    window.renderizarSocialPortal = function() {
+        posts = [];
+        pedidos = [];
+        social = { seguindo: false, seguidores: 0, membros: null };
         renderizarMural();
         renderizarSocial();
-    });
+        return atualizarMural();
+    };
+    window.renderizarMural = renderizarMural;
 })();
 </script>
 

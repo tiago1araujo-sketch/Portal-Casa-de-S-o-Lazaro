@@ -1,10 +1,14 @@
 {
+  "firestore": {
+    "rules": "firestore.rules"
+  },
   "hosting": [
     {
       "target": "portal",
       "public": ".",
       "ignore": [
         "firebase.json",
+        "firestore.rules",
         "**/.*",
         "**/node_modules/**",
         "censo/**",

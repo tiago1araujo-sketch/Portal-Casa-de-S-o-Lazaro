@@ -1,0 +1,138 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function ehAdmin() {
+      return request.auth != null &&
+        get(/databases/$(database)/documents/usuarios/$(request.auth.uid)).data.role == 'admin';
+    }
+    function perfilUsuario() {
+      return get(/databases/$(database)/documents/usuarios/$(request.auth.uid)).data;
+    }
+    function usuarioAtivo() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/usuarios/$(request.auth.uid))
+        && perfilUsuario().get('ativo', true) != false;
+    }
+    function moduloLiberado(cursoId) {
+      return usuarioAtivo()
+        && cursoId in perfilUsuario().get('modulosPermitidos', []);
+    }
+    function textoValido(valor, maximo) {
+      return valor is string && valor.size() > 0 && valor.size() <= maximo;
+    }
+    // Quem publica assina sempre com o próprio nome do cadastro.
+    function assinaComoSi(dados) {
+      return dados.autorUid == request.auth.uid
+        && dados.autor == perfilUsuario().get('nome', '')
+        && dados.criadoEm == request.time;
+    }
+
+    match /usuarios/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow read: if ehAdmin();
+      allow create: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.role == 'aluno'
+        && request.resource.data.ativo == true
+        && request.resource.data.modulosPermitidos == ['espiritualidade', 'quiz_umbanda'];
+      // O próprio usuário só pode trocar o avatar; nada de papel, módulos ou situação.
+      allow update: if usuarioAtivo()
+        && request.auth.uid == userId
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['avatar'])
+        && textoValido(request.resource.data.avatar, 40);
+      allow create, update, delete: if ehAdmin();
+    }
+    match /configuracoes/geral {
+      allow read: if true;
+      allow write: if ehAdmin();
+    }
+    match /resultadosQuiz/{resultadoId} {
+      allow create: if request.auth != null && request.resource.data.uid == request.auth.uid;
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow read: if ehAdmin();
+      allow update, delete: if false;
+    }
+    match /cursos/{cursoId} {
+      allow read: if ehAdmin() || usuarioAtivo();
+      allow create, update, delete: if ehAdmin();
+      match /aulas/{aulaId} {
+        allow read: if ehAdmin() || moduloLiberado(cursoId);
+        allow create, update, delete: if ehAdmin();
+      }
+    }
+    match /avisos/{avisoId} {
+      allow read: if ehAdmin() || usuarioAtivo();
+      allow create, update, delete: if ehAdmin();
+    }
+
+    // Progresso das aulas: cada usuário vê e grava somente o seu.
+    match /progresso/{userId} {
+      allow read: if usuarioAtivo() && request.auth.uid == userId;
+      allow create, update: if usuarioAtivo()
+        && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['concluidas', 'ultimaAula', 'atualizadoEm'])
+        && request.resource.data.get('concluidas', {}) is map
+        && request.resource.data.get('ultimaAula', {}) is map;
+    }
+
+    // Mural da comunidade.
+    match /mural/{postId} {
+      allow read: if usuarioAtivo();
+      allow create: if usuarioAtivo()
+        && request.resource.data.keys().hasOnly(['autorUid', 'autor', 'tipo', 'texto', 'curtidas', 'criadoEm'])
+        && assinaComoSi(request.resource.data)
+        && request.resource.data.tipo in ['pergunta', 'resumo', 'desafio']
+        && textoValido(request.resource.data.texto, 2000)
+        && request.resource.data.curtidas == [];
+      // Curtir ou descurtir: só mexe no próprio uid dentro da lista.
+      allow update: if usuarioAtivo()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['curtidas'])
+        && request.resource.data.curtidas is list
+        && request.resource.data.curtidas.size() == request.resource.data.curtidas.toSet().size()
+        && request.resource.data.curtidas.toSet().difference(resource.data.curtidas.toSet()).hasOnly([request.auth.uid])
+        && resource.data.curtidas.toSet().difference(request.resource.data.curtidas.toSet()).hasOnly([request.auth.uid]);
+      allow delete: if usuarioAtivo() && (resource.data.autorUid == request.auth.uid || ehAdmin());
+    }
+    match /muralRespostas/{respostaId} {
+      allow read: if usuarioAtivo();
+      allow create: if usuarioAtivo()
+        && request.resource.data.keys().hasOnly(['postId', 'autorUid', 'autor', 'texto', 'criadoEm'])
+        && assinaComoSi(request.resource.data)
+        && textoValido(request.resource.data.texto, 1000)
+        && textoValido(request.resource.data.postId, 60)
+        && exists(/databases/$(database)/documents/mural/$(request.resource.data.postId));
+      allow delete: if usuarioAtivo() && (
+        resource.data.autorUid == request.auth.uid
+        || ehAdmin()
+        || get(/databases/$(database)/documents/mural/$(resource.data.postId)).data.autorUid == request.auth.uid);
+    }
+    match /seguidores/{userId} {
+      allow read: if usuarioAtivo();
+      allow create: if usuarioAtivo() && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['criadoEm']);
+      allow delete: if usuarioAtivo() && request.auth.uid == userId;
+    }
+    // Pedidos e convites têm contato pessoal: só quem pediu e os administradores leem.
+    match /pedidosPortal/{pedidoId} {
+      allow read: if usuarioAtivo() && (resource.data.solicitanteUid == request.auth.uid || ehAdmin());
+      allow create: if usuarioAtivo()
+        && request.resource.data.keys().hasOnly(['solicitanteUid', 'solicitanteNome', 'modo', 'nome', 'contato', 'motivo', 'status', 'criadoEm'])
+        && request.resource.data.solicitanteUid == request.auth.uid
+        && request.resource.data.solicitanteNome == perfilUsuario().get('nome', '')
+        && request.resource.data.criadoEm == request.time
+        && request.resource.data.status == 'pendente'
+        && request.resource.data.modo in ['solicitar', 'convidar']
+        && textoValido(request.resource.data.nome, 120)
+        && textoValido(request.resource.data.contato, 160)
+        && textoValido(request.resource.data.motivo, 1000);
+      allow update: if ehAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'decididoPor', 'decididoEm'])
+        && request.resource.data.status in ['aprovado', 'recusado'];
+      allow delete: if ehAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
